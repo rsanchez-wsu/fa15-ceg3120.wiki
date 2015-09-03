@@ -5,3 +5,5 @@ Hello!
 To the class!
 
 Everybody!
+
+Clap your hands!
