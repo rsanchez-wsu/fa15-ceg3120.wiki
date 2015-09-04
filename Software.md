@@ -15,4 +15,7 @@ These IDEs either come with git integration out of the box or have a plugin (tha
 * [Notepad++](https://notepad-plus-plus.org/)
 
 ### Utilities
-* **Profiler** [[VisualVM Eclipse Plugin](https://visualvm.java.net/eclipse-launcher.html)/[VisualVM IDEA Plugin](https://plugins.jetbrains.com/plugin/7115?pr=idea)/[Netbeans Feature](https://profiler.netbeans.org/)] - Measures and displays memory, CPU, and disk usage among functions, plus more. Essential for tracking down memory leaks and out-of-control loops.
+* **Profiler** [VisualVM Eclipse Plugin](https://visualvm.java.net/eclipse-launcher.html) / [VisualVM IDEA Plugin](https://plugins.jetbrains.com/plugin/7115?pr=idea) / [Netbeans Feature](https://profiler.netbeans.org/)  
+Measures and displays memory, CPU, and disk usage among functions, plus more. Essential for tracking down memory leaks and out-of-control loops.
+* **Decompiler** [JD-GUI](http://jd.benow.ca/)  
+The java compiler turns human-readable code into java bytecode readable by any appropriately-versioned java virtual machine which converts that bytecode into a machine-specific form on the fly. This means that it's fairly easy to reverse-engineer the human-readable code from java bytecode. Just drag a jar file or class files onto the executable. Do note that the decompiled classes are a close approximation, not the exact code that was compiled.
