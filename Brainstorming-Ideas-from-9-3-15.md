@@ -22,6 +22,7 @@ Allow a user to submit a household construction project for competitive bids by 
 * List sorting/Profile
 * Search for just contractors 
 * Abuse reporting button/ticket system
+* Description of materials, procedures the contractor have to preform.
 
 ### Server
 * GUI (But nobody likes swing, because they are dumb)
