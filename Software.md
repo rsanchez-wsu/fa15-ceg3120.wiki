@@ -1,1 +1,15 @@
-initial
+**[Git](https://git-scm.com/)** - You need this. Any OS is supported (pretty much)
+
+**[Gist](https://gist.github.com/)** - Github's own pastebin, turns snippets into mini-repos
+
+#### IDEs
+* [Eclipse](https://eclipse.org/) (Roberto's choice, perfectly good, on the lab computers)
+* [IDEA](https://www.jetbrains.com/idea/) (My personal choice)
+* [Netbeans](https://netbeans.org/) (On other lab computers on campus, also perfectly good)
+
+These IDEs either come with git integration out of the box or have a plugin (that's preinstalled in the case of Eclipse on the lab computers) to add it. This integration is usually pretty good, just be sure to read all the popups carefully instead of clicking "Yes!" on all of them immediately.
+
+#### Text Editors
+(My favorites) (If you're a masochist who doesn't want to use an IDE)
+* [Sublime Text](http://www.sublimetext.com/) (My choice)
+* [Notepad++](https://notepad-plus-plus.org/)
