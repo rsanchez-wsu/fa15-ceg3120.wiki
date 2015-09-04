@@ -1,5 +1,7 @@
 **[Git](https://git-scm.com/)** - Any OS is supported (pretty much)
 
+**[Gist](https://gist.github.com/)** - Github's own pastebin, turns snippets into mini-repos
+
 #### IDEs
 * [Eclipse](https://eclipse.org/) (Roberto's choice, perfectly good, on the lab computers)
 * [IDEA](https://www.jetbrains.com/idea/) (My personal choice)
