@@ -17,5 +17,5 @@ For more in-depth advice regarding choosing what and how you test, you can read 
 * [Equivalence Partitioning](https://en.wikipedia.org/wiki/Equivalence_partitioning) - Wikipedia
 * [Boundary-value analysis](https://en.wikipedia.org/wiki/Equivalence_partitioning) - Wikipedia
 * [All-pairs testing](https://en.wikipedia.org/wiki/Equivalence_partitioning) - Wikipedia
-* [The Art of Unit Testing](http://www.amazon.com/gp/product/1617290890?ie=UTF8&camp=213733&creative=393185&creativeASIN=1617290890&linkCode=shr&tag=iserializable-20) - Amazon
+* [The Art of Unit Testing](http://www.amazon.com/gp/product/1617290890?ie=UTF8&camp=213733&creative=393185&creativeASIN=1617290890&linkCode=shr&tag=iserializable-20) - Amazon (This book is excellent)
 * [How writing Unit Tests forces you to write Good Code: And 7 bad arguments why you shouldn't](http://blog.agilistic.nl/how-writing-unit-tests-force-you-to-write-good-code-and-6-bad-arguments-why-you-shouldnt/)
