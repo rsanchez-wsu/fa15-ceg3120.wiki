@@ -17,7 +17,7 @@ Ant's instruction file, Jenkins (or another build service) looks here to figure 
 
 **Writing Things On Github That Look Fancy** [Read Me 1](https://help.github.com/articles/markdown-basics/), [Read Me 2](https://help.github.com/articles/writing-on-github/)
 
-**Important Git Commands** [Docs](https://git-scm.com/documentation) [Picture Guide](http://rogerdudler.github.io/git-guide/)
+**Important Git Commands** [Docs](https://git-scm.com/documentation), [Picture Guide](http://rogerdudler.github.io/git-guide/)
 * `git clone https://github.com/rsanchez-wsu/fa15-ceg3120.git` Clone a repo onto your machine.
 * `git add MyFile.txt` Tells git to begin tracking a file. If a file is not tracked it WILL NOT be committed.
 * `git branch MyBranch` Creates a new branch for the repo, branched from whichever commit your local repo is on.
