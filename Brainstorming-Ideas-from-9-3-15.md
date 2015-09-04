@@ -23,6 +23,7 @@ Allow a user to submit a household construction project for competitive bids by 
 * Search for just contractors 
 * Abuse reporting button/ticket system
 * Description of materials, procedures the contractor have to preform.
+    * Allow the homeowner to upload image files. (max size limit to alleviate network congestion?)
 
 ### Server
 * GUI (But nobody likes swing, because they are dumb)
