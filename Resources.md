@@ -31,6 +31,7 @@ When you are developing on a seperate branch from master you will eventually nee
 * `git pull origin master`
 * `git merge MyBranch`
 * `git push origin master`
+
 If you have made changes to files that conflict with changes made by others between when you split off the branch and when you're trying to merge, git will prompt you for decisions regarding how to resolve those conflicts. Think very carefully and talk to other people about how you proceed. If you are developing ON master and are simply behind such that you need to merge, the easiest way to accomplish this is:
 * `git merge origin/master`
 * `git push origin master`
