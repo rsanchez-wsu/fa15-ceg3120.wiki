@@ -1,14 +1,14 @@
-# [Home](https://github.com/rsanchez-wsu/fa15-ceg3120/wiki/)
+# [[Home]]
 
 # Features
 
-[Core Features](https://github.com/rsanchez-wsu/fa15-ceg3120/wiki/Core-Features)
+[[Core Features]]
 
-[UX Features](https://github.com/rsanchez-wsu/fa15-ceg3120/wiki/UX-Features)
+[[UX Features]]
 
-[Networking Features](https://github.com/rsanchez-wsu/fa15-ceg3120/wiki/Networking-Features)
+[[Networking Features]]
 
-[Server Features](https://github.com/rsanchez-wsu/fa15-ceg3120/wiki/Server-Features)
+[[Server Features]]
 
 # Resources
-[Resources](https://github.com/rsanchez-wsu/fa15-ceg3120/wiki/Resources)
+[[Resources]]
