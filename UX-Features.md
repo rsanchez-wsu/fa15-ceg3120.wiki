@@ -3,5 +3,6 @@
 * List sorting/Profile
 * Search for just contractors
 * Abuse reporting button/ticket system
-* Description of materials, procedures the contractor have to preform.
+* Description of materials, procedures the contractor have to perform.
     * Allow the homeowner to upload image files. (max size limit to alleviate network congestion?)
+* Contractor invoice printing
