@@ -1,4 +1,7 @@
+# [Home](https://github.com/rsanchez-wsu/fa15-ceg3120/wiki/)
+
 # Features
+
 [Core Features](https://github.com/rsanchez-wsu/fa15-ceg3120/wiki/Core-Features)
 
 [UX Features](https://github.com/rsanchez-wsu/fa15-ceg3120/wiki/UX-Features)
