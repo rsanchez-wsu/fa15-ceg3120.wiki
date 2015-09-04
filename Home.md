@@ -1,7 +1,3 @@
 Welcome to the fa15-ceg3120 wiki!
 
-Hello!
-
-Everybody!
-
-https://git-scm.com/downloads <-- Here's git for windows
+Hello! Please read the Resources page over here if you're new to developing with source control ---->
