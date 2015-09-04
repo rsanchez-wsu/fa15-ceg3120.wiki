@@ -11,4 +11,4 @@
 [[Server Features]]
 
 # Resources
-[[Resources]]
+[[Git]]
