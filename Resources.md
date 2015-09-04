@@ -22,3 +22,4 @@ Ant's instruction file, Jenkins (or another build service) looks here to figure 
 * `git add MyFile.txt` Tells git to begin tracking a file. If a file is not tracked it WILL NOT be committed.
 * `git branch MyBranch` Creates a new branch for the repo, branched from whichever commit your local repo is on.
 * `git checkout MyBranch` Changes your local repo to another branch. The default branch is master.
+* `git push origin MyBranch` Pushes any commits you have made locally to MyBranch to origin (the default target repo for pushes)
