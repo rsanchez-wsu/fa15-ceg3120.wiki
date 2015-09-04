@@ -1,9 +1,9 @@
 **[Git](https://git-scm.com/)** - You need this. Any OS is supported (pretty much)
 
-#### .gitignore
+**.gitignore**  
 VERY IMPORTANT! The file in the root of a repository that tells git "Please do not commit 12 gigs of extraneous data I made while testing" and other similar things. [Example](https://github.com/Shukaro/Artifice/blob/master/.gitignore), [Docs](http://git-scm.com/docs/gitignore)
 
-#### build.xml
+**build.xml**  
 Ant's instruction file, Jenkins (or another build service) looks here to figure out what it needs to do when building with ant. You probably won't need to edit this (for this class.) [Example](https://github.com/Shukaro/Artifice/blob/556d7997767d238ac9c94162870ef6bdb1f420b8/build.xml)
 
 **Writing Things On Github That Look Fancy** [Read Me 1](https://help.github.com/articles/markdown-basics/), [Read Me 2](https://help.github.com/articles/writing-on-github/)
