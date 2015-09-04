@@ -1,3 +1,5 @@
+Git - You need this. Any OS is supported (pretty much)
+
 #### .gitignore
 VERY IMPORTANT! The file in the root of a repository that tells git "Please do not commit 12 gigs of extraneous data I made while testing" and other similar things. [Example](https://github.com/Shukaro/Artifice/blob/master/.gitignore), [Docs](http://git-scm.com/docs/gitignore)
 
