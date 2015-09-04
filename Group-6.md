@@ -1,7 +1,7 @@
 # List of members in Group 6:
 
-1. 
-2. 
+1. Paul Quackenbush
+2. Aaron Siniff
 3. 
 4. 
 5. 
