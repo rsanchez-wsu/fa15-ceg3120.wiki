@@ -25,7 +25,7 @@ Ant's instruction file, Jenkins (or another build service) looks here to figure 
 * `git push origin MyBranch` Pushes any commits you have made locally to MyBranch to origin (the default target repo for pushes)
 * `git config` Sets certain variables. I suggest running `git config --global user.name "My Name"` and `git config --global user.email johndoe@example.com`
 
-**Merging**
+**Merging - READ ME I AM VERY IMPORTANT**
 When you are developing on a seperate branch from master you will eventually need to merge your work back into master. The easiest way to do this is:
 * `git checkout master`
 * `git pull origin master`
