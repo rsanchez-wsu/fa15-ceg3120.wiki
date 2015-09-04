@@ -1,16 +1,11 @@
 # [[Home]]
 
-# Features
+### Features
+* [[Core Features]]
+* [[UX Features]]
+* [[Networking Features]]
+* [[Server Features]]
 
-[[Core Features]]
-
-[[UX Features]]
-
-[[Networking Features]]
-
-[[Server Features]]
-
-# Resources
-[[Git]]
-
-[[Software]]
+### Resources
+* [[Git]]
+* [[Software]]
