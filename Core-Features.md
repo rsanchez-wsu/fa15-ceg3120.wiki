@@ -4,4 +4,5 @@
 * Contractor promotion advertisement
 * Payment System/invoices
 * Scheduling
-* Contractor invoice printing
+* Contractor jobs management
+ * Contractor invoice printing
