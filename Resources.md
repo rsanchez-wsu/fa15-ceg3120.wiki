@@ -14,3 +14,5 @@ VERY IMPORTANT! The file in the root of a repository that tells git "Please do n
 
 **build.xml**
 Ant's instruction file, Jenkins (or another build service) looks here to figure out what it needs to do when building with ant. You probably won't need to edit this (for this class.) [Example](https://github.com/Shukaro/Artifice/blob/556d7997767d238ac9c94162870ef6bdb1f420b8/build.xml)
+
+**Writing Things On Github That Look Fancy** [Read Me 1](https://help.github.com/articles/markdown-basics/), [Read Me 2](https://help.github.com/articles/writing-on-github/)
