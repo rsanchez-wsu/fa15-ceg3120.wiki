@@ -13,3 +13,6 @@ These IDEs either come with git integration out of the box or have a plugin (tha
 (My favorites) (If you're a masochist who doesn't want to use an IDE)
 * [Sublime Text](http://www.sublimetext.com/) (My choice)
 * [Notepad++](https://notepad-plus-plus.org/)
+
+### Utilities
+* **Profiler** [[VisualVM Eclipse Plugin](https://visualvm.java.net/eclipse-launcher.html)/[VisualVM IDEA Plugin](https://plugins.jetbrains.com/plugin/7115?pr=idea)/[Netbeans Feature](https://profiler.netbeans.org/)] - Measures and displays memory, CPU, and disk usage among functions, plus more. Essential for tracking down memory leaks and out-of-control loops.
