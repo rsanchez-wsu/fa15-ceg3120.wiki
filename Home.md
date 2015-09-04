@@ -1,6 +1,6 @@
 Welcome to the fa15-ceg3120 wiki!
 
-Hello! Please read the [[Resources]] page if you're new to git!
+Hello! Please read the Resources section if you're new to any of the topics or looking for recommendations.
 
 If you create a new page, please add it to the sidebar for easier navigation.
 
