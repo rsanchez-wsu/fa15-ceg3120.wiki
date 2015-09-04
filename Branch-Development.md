@@ -7,7 +7,7 @@ Generally speaking, a branch should be created and developed on whenever you are
 
 After you have created a branch you should also perform a `git push origin myDescriptiveBranchName` in order to create it on the remote repo as well. At this point, all commits working on that feature or bugfix should be performed on that branch ONLY.
 
-**When should I merge my branch back into `master`?**
+**When should I merge my branch back into `master`?**  
 A development branch should be merged back into `master` if and only if either its feature is in a functional state or the bug that it addresses is fixed. The simplest way to merge a branch back into `master` is with the following commands:
 * `git checkout master`
 * `git pull origin master`
