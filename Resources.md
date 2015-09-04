@@ -1,4 +1,4 @@
-**[Git](https://git-scm.com/)** - Any OS is supported (pretty much)
+**[Git](https://git-scm.com/)** - You need this. Any OS is supported (pretty much)
 
 **[Gist](https://gist.github.com/)** - Github's own pastebin, turns snippets into mini-repos
 
