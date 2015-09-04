@@ -17,7 +17,7 @@ Allow a user to submit a household construction project for competitive bids by 
 * Async. Communication
 
 ### UX
-* User set reserve (minimum)
+* User set reserve (minimum dollar amount for contractors or maximum amount for home owners)
 * Objective measurement of contractor performance 
 * List sorting/Profile
 * Search for just contractors 
