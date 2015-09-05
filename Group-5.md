@@ -1,9 +1,9 @@
 # List of members in Group 5:
 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
+1. Jason Phares
+2. Ethan Lavarnway
+3. Cody Bensman
+4. Jonathan Thomas
+5. Ethan Dennewitz
+6. Connor Moorman
+7. Marcelle Bonterre
