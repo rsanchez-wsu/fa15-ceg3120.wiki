@@ -2,7 +2,7 @@
 
 1. Emily Novak
 2. Carly Rolfes (CharRols)
-3. 
-4. 
-5. 
+3. Quintin Oliver
+4. Jacob Kern (jakern)
+5. Khoa Nguyen
 6. 
