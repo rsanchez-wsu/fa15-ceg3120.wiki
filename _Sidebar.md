@@ -1,16 +1,20 @@
 # [[Home]]
 
+## Prod
+
 ### Features
 * [[Core Features]]
 * [[UX Features]]
 * [[Networking Features]]
 * [[Server Features]]
 
-### Resources
-* [[Git]]
-* [[Software]]
-* [[Unit Testing]]
-* [[Branch Development]]
+### Product Manangement
+* [[Marketing-&-Overall-Graphic-Design]]
+
+## Dev
+
+### Implementation
+* [[Ideas-for-implementation]]
 
 ### Development Group Members
 * [[Group 1]]
@@ -19,3 +23,9 @@
 * [[Group 4]]
 * [[Group 5]]
 * [[Group 6]]
+
+### Resources
+* [[Git]]
+* [[Software]]
+* [[Unit Testing]]
+* [[Branch Development]]
