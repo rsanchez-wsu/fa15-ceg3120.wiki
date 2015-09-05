@@ -12,6 +12,7 @@
 * [[Marketing-&-Overall-Graphic-Design]]
 
 ## Dev
+* [[Database Entity Models]]
 
 ### Implementation
 * [[Ideas-for-implementation]]
