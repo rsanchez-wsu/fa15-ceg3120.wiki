@@ -5,3 +5,4 @@
 * Abuse reporting button/ticket system
 * Description of materials, procedures the contractor have to perform.
     * Allow the homeowner to upload image files. (max size limit to alleviate network congestion?)
+* Allow contractors to view all job postings or only those related to a certain field (a plumber may not want to look at electrical work)
