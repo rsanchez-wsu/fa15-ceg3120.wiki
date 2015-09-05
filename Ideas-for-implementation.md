@@ -5,6 +5,7 @@ Jason Gottweis:I think the posts for work should have a number. It should start 
 Jason Gottweis: Server should be able to store finished and unfinished jobs for easy access when searching.
 
 Ethan Dennewitz: Who is allowed to sign up as a contractor only those with a company and license? or could a local handyman or retired contractor sign up? 
+* Carly Rolfes: We could let anyone sign up but then have a verification system where you have to have a license to be verified and then the homeowner can choose if they want a verified contractor or an unverified handyman and be able to search accordingly.
 
 Ethan Dennewitz: When a bid is placed the estimated job time and availability along with the price should be displayed,some people would be willing to pay more if the job could be done sooner.
 
