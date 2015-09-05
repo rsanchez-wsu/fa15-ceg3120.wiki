@@ -1,7 +1,10 @@
+### All Dates are ISO 8601 Strings
+
 ## User
 * id : Int
 * name : String
 * email : String
+* memberSince : String
 
 ## UserPostedJobs
 * userID : Int
@@ -61,4 +64,5 @@
 * userID : Int
 * contractorID : Int
 * jobID : Int
+* date : String
 * comment : String
