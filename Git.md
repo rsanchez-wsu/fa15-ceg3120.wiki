@@ -15,6 +15,8 @@ Ant's instruction file, Jenkins (or another build service) looks here to figure 
 * `git checkout MyBranch` Changes your local repo to another branch. The default branch is master.
 * `git push origin MyBranch` Pushes any commits you have made locally to MyBranch to origin (the default target repo for pushes)
 * `git config` Sets certain variables. I suggest running `git config --global user.name "My Name"` and `git config --global user.email johndoe@example.com`
+* `git stash` Pushes your current dirty state (any uncommitted changes) onto a local stack. This is useful if you are working on multiple branches as it gives you a clean slate before fetching or pulling from another branch.
+    * Some common arguments to stash: `git stash apply`, `git stash list`, `git stash pop`
 
 Put these commands into git bash (comes with git) instead of the normal command line, if you want to ensure that they work.
 
