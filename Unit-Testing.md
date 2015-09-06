@@ -3,7 +3,7 @@ The simplest method of implementing unit tests for a java application is by usin
 
 Physically writing test cases is quite easy:
 
-1. Create a designated public (non-static) testing class to contain all the tests for a specific feature, don't throw all your tests into one class.
+1. Create a designated public (non-static) testing class to contain all the tests for a specific feature, don't throw all your tests into one class. Appending "Test" to the class name containing the methods being tested is a good naming convention and allows the test classes to follow the same package structure of the source.
 1. Create each specific test as a method with the following signature `public void someTestName()`
 1. Annotate each test method with `@Test`
 1. Annotate methods to run before and after each test with the `@Before` and `@After` annotations, respectively.
