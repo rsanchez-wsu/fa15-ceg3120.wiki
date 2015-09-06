@@ -9,3 +9,4 @@
 * Allow contractors to view all job postings or only those related to a certain field (a plumber may not want to look at electrical work)
 * Allow homeowners and contractors to respond to recent reviews. 
 * Bio for contractors (years in business, area, project types, business affiliation, etc.)
+* Allow homeowners to view similar projects and the costs of those projects
