@@ -4,6 +4,7 @@
 * id : Int
 * name : String
 * email : String
+* password : String
 * memberSince : String
 
 ## UserPostedJobs
@@ -18,6 +19,7 @@
 * id : Int
 * name : String
 * email : String
+* password : String
 * finishedJobs : Int
 * isPromoted : Boolean
 
