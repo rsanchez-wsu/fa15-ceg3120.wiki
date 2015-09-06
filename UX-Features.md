@@ -10,4 +10,5 @@
 * Allow homeowners and contractors to respond to recent reviews. 
 * Bio for contractors (years in business, area, project types, business affiliation, etc.)
 * Allow homeowners to view similar projects and the costs of those projects
+     *  Reports of previous jobs should be sanitized of personal information, for users privacy.
 * Allow contractors to view a map that displays where available clients are located.
