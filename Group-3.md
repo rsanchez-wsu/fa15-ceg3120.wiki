@@ -2,7 +2,7 @@
 
 1. Emily Novak
 2. Dallas Miller (DJ)
-3. 
+3. Jason Gottweis
 4. 
 5. 
 6. 
