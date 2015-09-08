@@ -1,8 +1,8 @@
 # List of members in Group 2:
 
-1. 
-2. Carly Rolfes (CharRols)
-3. Quintin Oliver (QLaVell)
-4. Jacob Kern (jakern)
-5. Khoa Nguyen (nguyen90)
-6. Matthew "Josh" Harris (jwalkngharris)
+1. Carly Rolfes (CharRols)
+2. Quintin Oliver (QLaVell)
+3. Jacob Kern (jakern)
+4. Khoa Nguyen (nguyen90)
+5. Matthew "Josh" Harris (jwalkngharris)
+6. 
