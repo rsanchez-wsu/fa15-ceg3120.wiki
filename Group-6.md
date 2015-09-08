@@ -6,4 +6,4 @@
 4. Joe Dobrovolc
 5. Katrina Scott (username:katrinaScott)
 6. Brian Knotts
-7. Corey Miller
+7. Corey Miller (CJMiller94)
