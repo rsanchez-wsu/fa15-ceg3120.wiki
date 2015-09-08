@@ -10,3 +10,4 @@ Ethan Dennewitz: Who is allowed to sign up as a contractor only those with a com
 Ethan Dennewitz: When a bid is placed the estimated job time and availability along with the price should be displayed,some people would be willing to pay more if the job could be done sooner.
 
 Corey Miller:I like this ID idea, I do however suggest to further expand on the ending of a job bid. Instead of making the job just visible to the homeowner and the contractor who received it, I believe it would make more sense to at least notify the other contractors that the bid is now closed, so its more apparent to them that they lost the bid and not that the bid just disappeared.  
+* I agree with your idea. Once a bid has been accepted, an email could go out to the contractors who did not win the bid, informing them that it is closed. The job would then be marked as closed/taken on the app and contractors could no longer submit bids for it.
