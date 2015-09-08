@@ -4,5 +4,5 @@
 2. Keith Cooper (cooper.192@wright.edu)
 3. Sean Webb
 4. Bret Tagliaferri
-5. Brian Tighe
-6. Tanner Robinaugh
+5. Brian Tighe (tighe.5@wright.edu)
+6. Tanner Robinaugh (tannerrobinaugh@gmail.com)
