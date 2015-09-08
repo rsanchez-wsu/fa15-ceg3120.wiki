@@ -4,4 +4,4 @@
 3. Oliver Ceccopieri (Opcecco)
 4. Luke Burnett (LABurn)
 5. Alexander (Evan) Parish (parishalexander)
-6. Corey Miller (CJMiller94)
+6.
