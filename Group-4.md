@@ -1,6 +1,6 @@
 # List of members in Group 4:
 
-1. Josh Thomas
+1. Josh Thomas (thomas.611@wright.edu)
 2. Keith Cooper (cooper.192@wright.edu)
 3. Sean Webb (webb.138@wright.edu)
 4. Bret Tagliaferri
