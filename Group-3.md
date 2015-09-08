@@ -4,5 +4,5 @@
 2. Dallas Miller (DJ)
 3. Jason Gottweis
 4. Ethan Bolender
-5. 
+5. Jonathan Rosen
 6. 
