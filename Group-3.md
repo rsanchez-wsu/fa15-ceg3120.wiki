@@ -3,6 +3,6 @@
 1. Emily Novak
 2. Dallas Miller (DJ)
 3. Jason Gottweis
-4. 
+4. Ethan Bolender
 5. 
 6. 
