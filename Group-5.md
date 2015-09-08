@@ -6,4 +6,4 @@
 4. Jonathan Thomas(username: samohtj)
 5. Ethan Dennewitz(username: edennewitz)
 6. Connor Moorman(username: CMoorman)
-7. Marcelle Bonterre(username: laanak08)
+7. Marcelle Bonterre(username: laanak08)<= Leader
