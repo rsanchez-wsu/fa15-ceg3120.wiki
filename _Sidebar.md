@@ -18,6 +18,7 @@
 * [[Ideas-for-implementation]]
 
 ### Development Group Members
+* [[Team Assignments]]
 * [[Group 1]]
 * [[Group 2]]
 * [[Group 3]]
