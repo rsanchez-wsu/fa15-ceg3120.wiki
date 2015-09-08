@@ -3,6 +3,6 @@
 1. Josh Thomas
 2. Keith Cooper
 3. Sean Webb
-4. 
+4. Bret Tagliaferri
 5. 
 6. 
