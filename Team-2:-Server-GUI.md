@@ -1,8 +1,7 @@
 # List of members in Team 2:
 
-1. Carly Rolfes (CharRols)
-2. Quintin Oliver (QLaVell)
-3. Jacob Kern (jakern)
-4. Khoa Nguyen (nguyen90)
-5. Matthew "Josh" Harris (jwalkngharris)
-6. 
+* **♔ Jacob Kern (jakern)**
+* Carly Rolfes (CharRols)
+* Quintin Oliver (QLaVell)
+* Khoa Nguyen (nguyen90)
+* Matthew "Josh" Harris (jwalkngharris) 
