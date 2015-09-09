@@ -20,7 +20,7 @@
 ### Development Group Members
 * [[Team Assignments]]
 * [[Group 1]]
-* [[Group 2]]
+* [[Team 2: Server GUI]]
 * [[Group 3]]
 * [[Group 4]]
 * [[Group 5]]
