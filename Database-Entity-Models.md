@@ -1,19 +1,22 @@
 ### All Dates are ISO 8601 Strings
 
-## User
+## Homeowner
 * id : Int
 * name : String
 * email : String
 * password : String
 * memberSince : String
 
-## UserPostedJobs
+## HomeownerPostedJobs
 * userID : Int
 * jobID : Int
 
-## UserReviews
+## HomeownerReviews
 * userID : Int
 * reviewID : Int
+* reviewText : String
+* reviewRating : Char 
+ * (0-5 stars?)
 
 ## Contractor
 * id : Int
@@ -26,6 +29,9 @@
 ## ContractorReviews
 * contractorID : Int
 * reviewID : Int
+* reviewText : String
+* reviewRating : Char 
+ * (0-5 ~~stars~~ hardhats?)
 
 ## Job
 * id : Int
@@ -34,6 +40,7 @@
 * expirationDate : String
 * description : String
 * picture : String
+ + URL/Location? How to send multiple images?
 * isFinished : Bool
 * winningBid : Float
 * hiredContractorID : Int
