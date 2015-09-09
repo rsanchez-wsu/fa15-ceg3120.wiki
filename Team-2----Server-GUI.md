@@ -1,4 +1,4 @@
-# List of members in Group 2:
+# List of members in Team 2:
 
 1. Carly Rolfes (CharRols)
 2. Quintin Oliver (QLaVell)
