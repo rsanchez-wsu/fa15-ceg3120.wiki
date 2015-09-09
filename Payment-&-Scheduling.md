@@ -1,6 +1,7 @@
 ##Brainstorming Ideas
      *	Some form of currency --> ConCoins/Zimbabwe dollars
-     *	Ask networking people about getting contractor info sent from some method of some kind in their code
+     *	Ask networking people about getting contractor info sent from some method 
+        of some kind in their code
      *	Java socket library 
      *	Yes or no buttons “confirm Payment?”
      *	Date fields of payments. 
