@@ -7,4 +7,5 @@
 4. Ethan Bolender (ethanbolender@gmail.com)
 5. Jonathan Rosen (mythrilman) (mythrilman8@gmail.com)
 6. Binh Nguyen (nguyen.108@wright.edu)
+7. Alexander Woodie (woodie.5@wright.edu)
 
