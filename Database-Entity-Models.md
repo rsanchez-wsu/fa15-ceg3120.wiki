@@ -15,7 +15,7 @@
 * userID : Int
 * reviewID : Int
 * reviewText : String
-* reviewRating : Int ( Doesn't need to be a char, can be just 0 to 5. )
+* reviewRating : Int ( Doesn't need to be a char, can be just 0 to 5 then handled by the GUI. )
  * (0-5 stars?)
 
 ## Contractor
@@ -32,7 +32,7 @@
 * contractorID : Int
 * reviewID : Int
 * reviewText : String
-* reviewRating : Char 
+* reviewRating : Int ( Doesn't need to be a char, can be just 0 to 5 then handled by the GUI. )
  * (0-5 ~~stars~~ hardhats?)
 
 ## Job
