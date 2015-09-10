@@ -13,3 +13,5 @@ Corey Miller:I like this ID idea, I do however suggest to further expand on the 
 * I agree with your idea. Once a bid has been accepted, an email could go out to the contractors who did not win the bid, informing them that it is closed. The job would then be marked as closed/taken on the app and contractors could no longer submit bids for it.
 
 Nathan: I propose that this discussion be moved to a forum. Wikis are not ideal for discussion.
+
+Jason Gottweis: A couple things. I was just wondering if we wanted to set up this system as a one time payment system, or as a payment schedule system. It will affect how our team will develop our payment system. Right now how we set it up is as follows: after the final bid, the winners contractor ID/name and the client ID/name along with the total bid(final cost) will be sent to a method that we were going to develop that allows the client and contractor to set up their payment. At this time we were only going to do a one time payment, however we could do this whatever way works best for the other groups. 
