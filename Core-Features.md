@@ -12,6 +12,7 @@
 * Time system/alerts for time left on bids
 * Upload a photo and post job request
 * Categorization of quality of job eg. rough and cheaper or high quality for a higher price  
+
 # CORE FEATURE/DESIGN IMPLEMENTATION (Incomplete)
 ##Review System  
 ###Interfaces with database, user client, and contractor client  
