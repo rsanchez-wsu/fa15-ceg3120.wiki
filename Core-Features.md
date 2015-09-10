@@ -12,6 +12,7 @@
 * Time system/alerts for time left on bids
 * Upload a photo and post job request
 * Categorization of quality of job eg. rough and cheaper or high quality for a higher price  
+* Will need to interface with the Networking piece to send get/post requests to the DB.
 
 ## CORE FEATURE/DESIGN IMPLEMENTATION (Incomplete)
 
