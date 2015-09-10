@@ -14,8 +14,11 @@
 ## Dev
 
 ### Implementation
-* [[Ideas-for-implementation]]
+* [[Ideas for implementation]]
 * [[Database Entity Models]]
+* [[Contractor GUI]]
+* [[Server Control GUI]]
+* [[Payment & Scheduling]]
 
 ### Development Group Members
 * [[Group 1: Networking Stack]]
