@@ -1,6 +1,6 @@
-Features:
-      Dash Board
-      Database:
-          Users database.
-          Contractors database.
+* Features:
+*       Dash Board:
+*       Database:
+*           Users database.
+*           Contractors database.
       
