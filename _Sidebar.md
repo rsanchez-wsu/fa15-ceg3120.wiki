@@ -23,7 +23,7 @@
 * [[Team 2: Server GUI]]
 * [[Group 3]]
 * [[Group 4]]
-* [[Group 5]]
+* [[Group 5: Core]]
 * [[Group 6]]
 
 ### Resources
