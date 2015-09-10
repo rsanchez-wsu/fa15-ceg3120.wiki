@@ -14,16 +14,16 @@
 * Categorization of quality of job eg. rough and cheaper or high quality for a higher price
 
 # CORE FEATURE/DESIGN IMPLEMENTATION (Incomplete)
-## Review System
-### Interfaces with database, user client, and contractor client
-*Database
- *Stores user/contractor review
- *Stores ID of user who posted review and to whom it was posted
-*User Client
- *Can post new reviews of contractors back to database
- *Can query database with user ID and return all reviews posted by user.
-*Contractor Client
- *Can query database with contractor ID and return all reviews of this contractor (Posted to contractor profile)
+*Review System
+ *Interfaces with database, user client, and contractor client
+  *Database
+   *Stores user/contractor review
+   *Stores ID of user who posted review and to whom it was posted
+  *User Client
+   *Can post new reviews of contractors back to database
+   *Can query database with user ID and return all reviews posted by user.
+  *Contractor Client
+   *Can query database with contractor ID and return all reviews of this contractor (Posted to contractor profile)
 ## Job Management System
 ### Interfaces with database, user client, contractor client, payment system
 *Database
