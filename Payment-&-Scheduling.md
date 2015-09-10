@@ -1,5 +1,5 @@
 ##GUI and Buttons
-     *	Yes or no buttons, “Confirm Payment?” and "Confirm Appointment?"
+     *	Yes or no buttons, “Confirm Payment?” and "Confirm Appointment?" possibly a "cancel all"
      *	Payment/ scheduling window GUI
         - Calendar object embedded. User clicks date and a table of appointment
           times appears, with buttons in one column for each selections saying
