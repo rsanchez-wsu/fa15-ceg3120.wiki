@@ -13,28 +13,32 @@
 * Upload a photo and post job request
 * Categorization of quality of job eg. rough and cheaper or high quality for a higher price  
 
-##CORE FEATURE/DESIGN IMPLEMENTATION (Incomplete)
-###Review System
-*Interfaces with database, user client, and contractor client
-*Database
-*Stores user/contractor review
-*Stores ID of user who posted review and to whom it was posted
-*User Client
-*Can post new reviews of contractors back to database
-*Can query database with user ID and return all reviews posted by user.
-*Contractor Client
-*Can query database with contractor ID and return all reviews of this contractor (Posted to contractor profile)
-###Job Management System
-*Interfaces with database, user client, contractor client, payment system
-*Database
-*Needs to store job info (Creation date, picture of job, job type, location, description, job ID, ect.)
-*Can sort jobs by job type (Allows for ease of use by Contractors working in specific fields)
-*Can be queried for job info
-*User Client
-*Needs GUI form on user client to enter Job info
-*Can post new job back to server/database to be processed
-*Contractor Client
-*Can query for posted jobs by job type.
-*Once a bid has been won, handles alerts of job deadlines
-*Payment System
-*Interfaces with payment system to handle processing of users paying and contractors being paid
+## CORE FEATURE/DESIGN IMPLEMENTATION (Incomplete)
+
+### Review System
+
+* Interfaces with database, user client, and contractor client
+* Database
+ + Stores user/contractor review
+ + Stores ID of user who posted review and to whom it was posted
+* User Client
+ + Can post new reviews of contractors back to database
+ + Can query database with user ID and return all reviews posted by user.
+* Contractor Client
+ + Can query database with contractor ID and return all reviews of this contractor (Posted to contractor profile)
+
+### Job Management System
+
+* Interfaces with database, user client, contractor client, payment system
+* Database
+ + Needs to store job info (Creation date, picture of job, job type, location, description, job ID, ect.)
+ + Can sort jobs by job type (Allows for ease of use by Contractors working in specific fields)
+ + Can be queried for job info
+* User Client
+ + Needs GUI form on user client to enter Job info
+ + Can post new job back to server/database to be processed
+* Contractor Client
+ + Can query for posted jobs by job type.
+ + Once a bid has been won, handles alerts of job deadlines
+* Payment System
+ + Interfaces with payment system to handle processing of users paying and contractors being paid
