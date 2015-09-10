@@ -1,7 +1,7 @@
 # Features:
 * Dash Board:
 * Analytics:
-** Jobs per month
+* * Jobs per month
 ** Number of users
 * Database:
 * Users database
