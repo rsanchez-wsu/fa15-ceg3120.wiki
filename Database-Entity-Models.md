@@ -20,8 +20,10 @@
 
 ## Contractor
 * id : Int
-* name : String
-* email : String
+* name : String, not null
+* email : String, not null
+* phone : String, max/min 10 chars
+* website: String
 * password : String
 * finishedJobs : Int
 * isPromoted : Boolean
