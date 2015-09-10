@@ -16,16 +16,19 @@
 # CORE FEATURE/DESIGN IMPLEMENTATION (Incomplete)
 ##Review System  
 
- *Interfaces with database, user client, and contractor client
-  *Database
-   *Stores user/contractor review
-   *Stores ID of user who posted review and to whom it was posted
-  *User Client
-   *Can post new reviews of contractors back to database
-   *Can query database with user ID and return all reviews posted by user.
-  *Contractor Client
-   *Can query database with contractor ID and return all reviews of this contractor (Posted to contractor profile)
-## Job Management System
+###Interfaces with database, user client, and contractor client  
+
+*Database
+ *Stores user/contractor review
+ *Stores ID of user who posted review and to whom it was posted
+*User Client
+ *Can post new reviews of contractors back to database
+ *Can query database with user ID and return all reviews posted by user.
+*Contractor Client
+ *Can query database with contractor ID and return all reviews of this contractor (Posted to contractor profile)  
+
+## Job Management System  
+
 ### Interfaces with database, user client, contractor client, payment system
 *Database
  *Needs to store job info (Creation date, picture of job, job type, location, description, job ID, ect.)
