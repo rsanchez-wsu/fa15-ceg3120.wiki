@@ -5,7 +5,7 @@
 * name : String
 * email : String
 * password : String
-* memberSince : String
+* memberSince : Date
 
 ## HomeownerPostedJobs
 * userID : Int
@@ -39,7 +39,7 @@
 * id : Int
 * budget : Float
 * datePosted : String
-* expirationDate : String
+* expirationDate : Date
 * description : String
 * picture : String
  + URL/Location? How to send multiple images?
@@ -75,5 +75,5 @@
 * userID : Int
 * contractorID : Int
 * jobID : Int
-* date : String
+* date : Date
 * comment : String
