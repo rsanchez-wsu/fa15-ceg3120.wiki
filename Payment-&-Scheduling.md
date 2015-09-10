@@ -7,8 +7,8 @@
      *	Date fields of payments. 
      *	Sends info to the database after payment
      *	Appointment times of dates
-     *	Embed calendar object from google/ look into calendar objects from google or built in 
-        Java calendar objects
+     *	Embed calendar object from google/ look into calendar objects 
+        from google or built in Java calendar objects
      *	Payment/ scheduling window GUI
      *	Send payment to Database group
 
