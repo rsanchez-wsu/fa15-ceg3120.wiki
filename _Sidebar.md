@@ -18,12 +18,11 @@
 * [[Database Entity Models]]
 
 ### Development Group Members
-* [[Team Assignments]]
-* [[Group 1]]
-* [[Team 2: Server GUI]]
-* [[Group 3]]
-* [[Group 4]]
-* [[Group 5]]
+* [[Group 1: Networking Stack]]
+* [[Group 2: Server GUI]]
+* [[Group 3: Payment and Scheduling]]
+* [[Group 4: Contractor GUI]]
+* [[Group 5: Core]]
 * [[Group 6: Homeowner GUI]]
 
 ### Resources
