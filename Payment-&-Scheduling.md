@@ -1,15 +1,26 @@
-##Brainstorming Ideas
-     *	Some form of currency --> ConCoins
-     *	Ask networking group about getting contractor info sent from some method 
-        of some kind in their code
-     *	Java socket library 
+##GUI and Buttons
      *	Yes or no buttons, “Confirm Payment?” and "Confirm Appointment?"
+     *	Payment/ scheduling window GUI
+        - Calendar object embedded. User clicks date and a table of appointment
+          times appears, with buttons in one column for each selections saying
+          "Choose Appointment Time."
+        - "Confirm Appointment?" Button will appear after the date and time 
+          are selected. 
+   
+##Implementation
+     * Ask networking group about getting contractor info sent from some method 
+       of some kind in their code
+     * Look into Java socket library 
+
+##Payment
+     *	Some form of currency --> ConCoins
      *	Date fields of payments. 
      *	Sends info to the database after payment
-     *	Appointment times of dates
+     *	Send payment to Database group
+
+##Scheduling
+     *	Appointment times and dates (JTable?)
      *	Embed calendar object from google/ look into calendar objects 
         from google or built in Java calendar objects
-     *	Payment/ scheduling window GUI
-     *	Send payment to Database group
 
 ##Group Member Responsibilities (tentative)
