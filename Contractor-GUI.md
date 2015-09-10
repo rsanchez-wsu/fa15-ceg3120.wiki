@@ -1,3 +1,3 @@
 Contractor GUI
-* Features
+# Features
 - User Info
