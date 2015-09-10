@@ -1,6 +1,6 @@
 # List of members in Group 6:
 
-1. Paul Quackenbush
+1. Paul Quackenbush *Group Leader*
 2. Aaron Siniff
 3. Andrew Dobrovolc (username:dobspeedy)
 4. Joe Dobrovolc   (Username:joedobrovolc)
