@@ -22,9 +22,11 @@
 * Database
  + Stores user/contractor review
  + Stores ID of user who posted review and to whom it was posted
+ + Stores helpful/not helpful count
 * User Client
  + Can post new reviews of contractors back to database
  + Can query database with user ID and return all reviews posted by user.
+ + Can mark review helpful/not helpful
 * Contractor Client
  + Can query database with contractor ID and return all reviews of this contractor (Posted to contractor profile)
 
