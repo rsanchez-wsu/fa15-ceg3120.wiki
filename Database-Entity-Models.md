@@ -15,7 +15,7 @@
 * userID : Int
 * reviewID : Int
 * reviewText : String
-* reviewRating : Char 
+* reviewRating : Int ( Doesn't need to be a char, can be just 0 to 5. )
  * (0-5 stars?)
 
 ## Contractor
