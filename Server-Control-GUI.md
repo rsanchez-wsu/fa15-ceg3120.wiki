@@ -17,3 +17,4 @@ Panel to add maintenance mass emails and such
 Administrators should also be able to insert and remove contractor and homeowner accounts from the database.
 * Are you sure? type user to delete it.
 
+View log files
