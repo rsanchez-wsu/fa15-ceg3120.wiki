@@ -16,6 +16,7 @@
 ### Implementation
 * [[Ideas for implementation]]
 * [[Database Entity Models]]
+* [[Homeowner UI]]
 * [[Contractor GUI]]
 * [[Server Control GUI]]
 * [[Payment & Scheduling]]
