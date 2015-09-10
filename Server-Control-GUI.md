@@ -1,11 +1,11 @@
-* Features:
-**      Dash Board:
+# Features:
+* Dash Board:
 * Analytics:
-* Jobs per month
-* number of users
-*       Database:
-*           Users database.
-*           Contractors database.
+** Jobs per month
+** Number of users
+* Database:
+* Users database
+* Contractors database
 
 A main part of the server GUI will be the administrative front end that con2 employees will be able to modify account information, enable/disable accounts, view account history, password reset. 
 
