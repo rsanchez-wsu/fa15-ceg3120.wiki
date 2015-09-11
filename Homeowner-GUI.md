@@ -1,11 +1,11 @@
 * Login page
-     -currents member
-     -new members
+     * current member
+     * new members
 * Create new job
 * profile
 * job history
-     -contractor review
+     * contractor review
 * current job requests
-     -payment options
-     -view bids
+     * payment options
+     * view bids
 * search functions
