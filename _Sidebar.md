@@ -13,8 +13,6 @@
 
 ## Dev
 
-### [[Groups]]
-
 ### Implementation
 * [[Ideas for implementation]]
 * [[Database Entity Models]]
@@ -28,3 +26,5 @@
 * [[Software]]
 * [[Unit Testing]]
 * [[Branch Development]]
+
+### [[Groups]]
