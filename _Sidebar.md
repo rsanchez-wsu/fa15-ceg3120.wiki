@@ -20,6 +20,7 @@
 * [[Contractor GUI]]
 * [[Server Control GUI]]
 * [[Payment & Scheduling]]
+* [[Networking]]
 
 ### Resources
 * [[Git]]
