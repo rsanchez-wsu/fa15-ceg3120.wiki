@@ -1,6 +1,3 @@
-* login popup
-     * current member
-     * new members
 * job history
     * This would require an http request to query the DB, preferably a POST request
 * new jobs
@@ -23,3 +20,16 @@ preparation for a POST request (*_REQ_*: XML schema)
             * Possible thumbnail?
             * Suggest multiple POSTs if we incorporate images and let the backend
 handle linking the images with the XML data
+* Login Popup
+    * UID & PWD field
+    * Login button
+    * Create New Profile link
+        * Opens new dialog with labels and textfields for data req. in profile
+            * Name
+            * Address
+            * Phone #
+            * UID
+            * PWD
+            * Submit Button
+                * Will need to communicate with the DB (validity checks: ensure UID is indeed unique)
+        * Once new profile is created, users will return to the login prompt
