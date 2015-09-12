@@ -20,9 +20,13 @@ Contractor GUI
     * Have the ability to check on the status of your current bids
         * Possibly a live feed?
     * Notification if you win a bid
+        * Send an email notification
 * Mark job as completed 
-    * Upload images of completed work 
+    * Upload images of completed work
+        * Allow these images to show up on the profile for other homeowners to see their work 
     * Information [hours worked, materials used, etc.])
     * Want to automatically log info on the job?
         * Price completed for
         * The contractors that bid on the job
+    * Possibly send invoice to the homeowner for completed work
+    * Send updates on progress to the homeowner if the job is more extensive
