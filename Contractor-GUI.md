@@ -1,8 +1,8 @@
 Contractor GUI
 # Features
 - Fields for login info (depending on how we chose to authenticate login)
-    * Username(and any restrictions we chose to put on said username)
-    * Password
+    * Username(and any restrictions we chose to put on said username)[String]
+    * Password[String]
         * will have to communicate with the DB team
 * (we may need to communicate with the other GUI's for a unified home/information page that then branches off to our individual applications)
     * Also allow for a creation of new accounts on this unified page 
@@ -11,6 +11,7 @@ Contractor GUI
 * Search for open jobs 
     * Ability to search by a variety of criteria
         * Proximity
+            * May want to do a similar function as the apartments.com client
         * Type of job
         * If there is a reserve set 
         * By reputation of the person looking to hire( IF we chose to implement this feature)
