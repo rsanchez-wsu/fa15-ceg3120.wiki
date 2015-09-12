@@ -5,7 +5,7 @@ Contractor GUI
     * Password
         * will have to communicate with the DB team
 * (we may need to communicate with the other GUI's for a unified home/information page that then branches off to our individual applications)
-* Also allow for a creation of new accounts on this unified page 
+    * Also allow for a creation of new accounts on this unified page 
 * Place to add pictures
     * Some sort of avatar? A profile picture perhaps?
 * Search for open jobs 
