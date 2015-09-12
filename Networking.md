@@ -8,3 +8,6 @@ I suggest making use of [Restlet Framework](http://restlet.com/projects/restlet-
 
 ## JDBC
 * Restlet extension available with connection pooling
+
+## XML
+* Restlet extension for XML/JSON object serialization
