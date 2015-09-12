@@ -1,6 +1,10 @@
 Contractor GUI
 # Features
-- User Info
+- Fields for login info (depending on how we chose to authenticate login)
+*Username
+*Password
+     -will have to communicate with the DB team
+*
 - Place to add pictures
 
 * Search for open jobs within range
