@@ -4,6 +4,7 @@ Contractor GUI
     * Username(and any restrictions we chose to put on said username)[String]
     * Password[String]
         * will have to communicate with the DB team
+    * Do we want to allow auto fill?
 * (we may need to communicate with the other GUI's for a unified home/information page that then branches off to our individual applications)
     * Also allow for a creation of new accounts on this unified page 
 * Place to add pictures
