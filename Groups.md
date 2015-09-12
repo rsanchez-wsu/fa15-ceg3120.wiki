@@ -31,7 +31,6 @@
 * Tanner Robinaugh (tannerrobinaugh@gmail.com)
 
 ## Group 5 (Core)
-* Jason Phares(username: SasquatchMighty)
 * Ethan Lavarnway(username: ELavarnway)
 * Cody Bensman (username: cbensman)
 * Jonathan Thomas(username: samohtj)
