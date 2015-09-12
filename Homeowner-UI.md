@@ -21,7 +21,7 @@ preparation for a POST request (*_REQ_*: XML schema)
             * Suggest multiple POSTs if we incorporate images and let the backend
 handle linking the images with the XML data
 * Login Popup (Test GUI interface below)
-![](http://imgur.com/NW6IzI3)
+![](http://i.imgur.com/NW6IzI3.png?1)
     * UID & PWD field
     * Login button
     * Create New Profile link
