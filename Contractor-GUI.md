@@ -15,6 +15,6 @@ Contractor GUI
         * By reputation of the person looking to hire( IF we chose to implement this feature)
 * Submit a bid for a job
     * Have the ability to check on the status of your current bids
-        *Possibly a live feed?
+        -Possibly a live feed?
     * Notification if you win a bid
 * Mark job as completed (upload images of completed work and information [hours worked, materials used, etc.])
