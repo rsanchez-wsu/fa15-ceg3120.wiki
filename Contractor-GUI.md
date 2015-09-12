@@ -1,10 +1,20 @@
 Contractor GUI
 # Features
 - Fields for login info (depending on how we chose to authenticate login)
-* Username(and any restrictions we chose to put on said username)
-* Password
-    * will have to communicate with the DB team
+    * Username(and any restrictions we chose to put on said username)
+    * Password
+        * will have to communicate with the DB team
+* (we may need to communicate with the other GUI's for a unified home/information page that then branches off to our individual applications)
 * Place to add pictures
-* Search for open jobs within range
+    * Some sort of avatar? A profile picture perhaps?
+* Search for open jobs 
+    * Ability to search by a variety of criteria
+        * Proximity
+        * Type of job
+        * If there is a reserve set 
+        * By reputation of the person looking to hire( IF we chose to implement this feature)
 * Submit a bid for a job
+    * Have the ability to check on the status of your current bids
+        *Possibly a live feed?
+    * Notification if you win a bid
 * Mark job as completed (upload images of completed work and information [hours worked, materials used, etc.])
