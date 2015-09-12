@@ -2,6 +2,7 @@ I suggest making use of [Restlet Framework](http://restlet.com/projects/restlet-
 
 ## OpenID login
 * Restlet extension available
+
 ## Live chat
 
 ## Asynchronous messages
