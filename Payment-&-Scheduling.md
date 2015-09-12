@@ -17,6 +17,9 @@
      *	Date fields of payments. 
      *	Sends info to the database after payment
      *	Send payment to Database group
+     *  Check the customer's balance in the Database before payment to make sure they can pay.
+     *  (tentative) A payment plan system
+
 
 ##Scheduling
      *	Appointment times and dates (JTable?)
