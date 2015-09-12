@@ -20,7 +20,8 @@ preparation for a POST request (*_REQ_*: XML schema)
             * Possible thumbnail?
             * Suggest multiple POSTs if we incorporate images and let the backend
 handle linking the images with the XML data
-* Login Popup
+* Login Popup (Test GUI interface below)
+![](http://imgur.com/NW6IzI3)
     * UID & PWD field
     * Login button
     * Create New Profile link
