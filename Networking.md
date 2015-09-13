@@ -12,3 +12,4 @@ I suggest making use of [Restlet Framework](http://restlet.com/projects/restlet-
 
 ## XML
 * Restlet extension for XML/JSON object serialization
+* *We should get a plan on the XML schema that is going to be passed from client to server* **Homeowner UI**
