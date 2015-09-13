@@ -22,3 +22,5 @@ View log files
 GUI Design:
 
 ![Rough Image Server GUI](http://i292.photobucket.com/albums/mm38/starssoftball15/Rough%20Sketch_Server%20GUI_zpsk2daxfag.jpg)
+
+*I like the idea of using tabbedView. I think I'm going to pitch that idea to my group as well. Thanks!* **Homeowner UI**
