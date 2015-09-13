@@ -7,6 +7,7 @@ Contractor GUI
     * Do we want to allow auto fill?
 * (we may need to communicate with the other GUI's for a unified home/information page that then branches off to our individual applications)
     * Also allow for a creation of new accounts on this unified page 
+        * *We were thinking of having new account creation as a function of the login dialog _Homeowner GUI_ *
 * Place to add pictures
     * Some sort of avatar? A profile picture perhaps?
 * Search for open jobs 
