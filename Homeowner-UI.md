@@ -4,6 +4,10 @@
      * view bids
      * payment options
 * profile
+     * show past jobs (which contracts they used for past jobs)
+     * how should we handle contact info (eg: where the contractor needs to go like address etc.)
+     * show rating from contractors
+     * show open jobs?
 * search options
      * Search for contractors
           * Options to narrow by distance, contractor specialty, or keyword.
