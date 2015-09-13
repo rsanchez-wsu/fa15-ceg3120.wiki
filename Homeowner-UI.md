@@ -37,4 +37,7 @@ handle linking the images with the XML data
                 * Will need to communicate with the DB (validity checks: ensure UID is indeed unique)
         * Once new profile is created, users will return to the login prompt
 * Home page
-     * Links to other pages, and general information and news updates.
+    * Links to other pages, and general information and news updates.
+    * *We should probably refer to windows and frames instead of "pages" to prevent confusion* 
+    * *News and updates could be a separate window that is displayed after successful login*
+        * *With focus going to this dialogBox*
