@@ -5,7 +5,9 @@
      * payment options
 * profile
 * search options
-
+     * Search for contractors
+          * Options to narrow by distance, contractor specialty, or keyword.
+     * Search past projects
 * Create New Job button
     * This button could hide the current frame while displaying a new frame
 containing the form that the user must fill to request a new job creation
@@ -34,3 +36,5 @@ handle linking the images with the XML data
             * Submit Button
                 * Will need to communicate with the DB (validity checks: ensure UID is indeed unique)
         * Once new profile is created, users will return to the login prompt
+* Home page
+     * Links to other pages, and general information and news updates.
