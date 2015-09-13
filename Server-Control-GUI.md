@@ -18,4 +18,7 @@ Administrators should also be able to insert and remove contractor and homeowner
 
 View log files
 
+
+GUI Design:
+
 ![Rough Image Server GUI](http://i292.photobucket.com/albums/mm38/starssoftball15/Rough%20Sketch_Server%20GUI_zpsk2daxfag.jpg)
