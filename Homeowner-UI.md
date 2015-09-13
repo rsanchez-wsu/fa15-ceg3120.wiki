@@ -1,3 +1,5 @@
+* possibly tabular in design?
+
 * job history
     * This would require an http request to query the DB, preferably a POST request
 * new jobs
