@@ -18,6 +18,7 @@ preparation for a POST request (*_REQ_*: XML schema)
         * JComboBox for job type (Plumbing, Electrical, etc)
         * Auto-fill name, address, phone# from profile
             * Allow editing with these fields, profile just provides default values
+            * JFormattedTextField for input
         * Get path to image file
             * Possible thumbnail?
             * Suggest multiple POSTs if we incorporate images and let the backend
@@ -30,7 +31,7 @@ handle linking the images with the XML data
         * Opens new dialog with labels and textfields for data req. in profile
             * Name
             * Address
-            * Phone #
+            * Phone # (JFormattedTextField)
             * UID
             * PWD
             * Submit Button
