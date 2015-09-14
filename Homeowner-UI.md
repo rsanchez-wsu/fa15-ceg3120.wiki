@@ -30,6 +30,8 @@ preparation for a POST request (*_REQ_*: XML schema)
 handle linking the images with the XML data
 * Login Popup (Test GUI interface below)
 ![](http://i.imgur.com/NW6IzI3.png?1)
+    * _We could share this with the contractor since both parties are required to log in_
+        * _Based on their account type launch corresponding window for further job creation/view_
     * UID & PWD field
     * Login button
     * Create New Profile link
