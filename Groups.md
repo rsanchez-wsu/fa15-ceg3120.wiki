@@ -1,3 +1,6 @@
+URL to Slack.  Slack is a collaborative tool that we can all use to easily communicate with each other.
+fallceg3120.slack.com
+
 ## Group 1 (Networking Stack)
 * Nathan Jent (nathanjent)
 * Devin Kloos (DevinJamesK)
