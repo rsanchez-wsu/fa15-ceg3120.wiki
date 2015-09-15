@@ -1,10 +1,12 @@
 #Logo/Title
 * Con^2 
-**Insert Logo Picture Here**
-* Logo possibly involving a t-square or a hard hat.
+* Potential logos can be found [here](http://imgur.com/a/RqE2F)
+* If you have a preference for one or multiple logos, please send the number (1-6) to scott.268@wright.edu (critiques/feedback also welcome- these are basically just first drafts and I live for constructive criticism)
+* In a week, I will upload either the most popular design or (if I don't receive any feedback) my personal choice
 
 #Color Scheme
 * In looking at a variety of contractors current websites, it seems that orange is a color that often reoccurs.
+* The typical orange/white construction stripes could be an interesting motif to incorporate 
 * Using the OSHA safety colors(red, orange, yellow, green, blue) may make the users feel more secure using the service.
 
 #Log In/Home Screen
