@@ -1,3 +1,6 @@
+Use this link to sign up for the class Slack channels.
+https://fallceg3120.slack.com/signup
+
 ## Group 1 (Networking Stack)
 * Nathan Jent (nathanjent)
 * Devin Kloos (DevinJamesK)
