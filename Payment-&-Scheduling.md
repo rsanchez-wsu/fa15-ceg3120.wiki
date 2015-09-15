@@ -25,5 +25,6 @@
      *	Appointment times and dates (JTable?)
      *	Embed calendar object from google/ look into calendar objects 
         from google or built in Java calendar objects
+     *  Possible candidate: JCalendar and Java.util.Calendar
 
 ##Group Member Responsibilities (tentative)
