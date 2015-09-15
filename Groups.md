@@ -1,5 +1,6 @@
 Use this link to sign up for the class Slack channels.
 https://fallceg3120.slack.com/signup
+Please sign up with a name that is recognizable by the team.
 
 ## Group 1 (Networking Stack)
 * Nathan Jent (nathanjent)
