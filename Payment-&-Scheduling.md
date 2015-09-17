@@ -1,3 +1,35 @@
+##Outline
+1. What we need to be sent:
+
+    1. The winning contractor ID, the client ID of the buyer, and the total cost of the job. 
+        
+        1. May be in the form of am XML file with all of the required information.
+        1. If in the form of XML we just need to know how you plan to structure it so we can parse it correctly.
+        1. If not let us know how you plan to send it so we can set it up to read correctly 
+
+1. Our part will then do the following:
+    1. Bring up a payment window that the client will use to pay
+        1. Payment may be done all at once or a payment plan can be set up to pay over time
+        1. If the latter we need to know whether that information will be stored in the Database or in the client/contractor information pages so we know who to send the updated information to. As an example we would send something like a date the next payment is due and for how much.
+    1. Will increment the amount in the contractor’s account of the job if paid all at once
+        1. Same as above we need to know what part of this project the account info is stored so we can sent the required updates to that info
+    1. Will be able to have an automatic payment so the money will come out of the clients account on the specified date.
+        1. Will need an error check to ensure that the required money is in the Clients account or it will send a message to the client telling them they do not have enough. 
+        1. (may have a reschedule option if needed)
+    1. The payment system will decrement the required amounts from the client’s account.
+        1. As stated earlier this can happen at the time of purchase or can happen if we wanted to do a scheduling system for paying parts at a time.
+
+1. Groups can expect our part to send the following:
+    1. An update for fields regarding money or payment dates.
+        1. **Need to know where this information has to be sent**
+        1. Can send this in an XML file if needed. **If not we need to know how to send it.**
+    1. If client does not pay in full we will have it set up to pay automatically on specified date.
+        1. First date will be determined at the time of payment.
+        1. Subsequent dates will be done either one at a time or can be set up for automatic payment. (Once a month, every other week, etc.) 
+
+Let us know if you group needs anything. Our group lead is Emily Novak, email: novak.17@wright.edu
+
+Or just ask through GitHub. 
 ##GUI and Buttons
      *	Yes or no buttons, “Confirm Payment?” and "Confirm Appointment?" possibly a "cancel all"
      *	Payment/ scheduling window GUI
