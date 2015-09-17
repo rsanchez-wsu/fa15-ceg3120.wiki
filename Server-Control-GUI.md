@@ -3,11 +3,11 @@ The Server Control GUI is the primary access point for the administrators to vie
 
 ## Dash Board ##
 The dash board will be the loading page of the Server Control GUI. From this page, the user will be able to access various features to edit, maintain, and troubleshoot issues with the application. These features may include, but are not limited to, the following:
-* [Analytics](###Analytics)
-* Database Access
-* Messaging System
-* Task Scheduler
-* System Logs
+* [Analytics](Server-Control-GUI#analytics)
+* [Database](Server-Control-GUI#database)
+* [Messaging System](Server-Control-GUI#messaging-system)
+* [Task Scheduler](Server-Control-GUI#task-scheduler)
+* [System Logs](Server-Control-GUI#system-logs)
   
 ### Analytics ###
 The analytics page will consist of a status information about the application. This may include information such as number of homeowners, number of contractors, total current jobs, total past jobs, completed jobs per month, system up-time, as well as the current status and version of the database and other protocols. The analytics page need not contain any methods to edit these features just to view the overall status of the application.  
