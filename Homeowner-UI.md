@@ -1,33 +1,26 @@
-* possibly tabular in design?
-* job history
-    * This would require an http request to query the DB, preferably a POST request
-* new jobs
-     * view bids
-     * payment options
-* profile
-     * show past jobs (which contracts they used for past jobs)
-     * how should we handle contact info (eg: where the contractor needs to go like address etc.)
-     * show rating from contractors
-     * show open jobs?
-* search options
-     * Search for contractors
-          * Options to narrow by distance, contractor specialty, or keyword.
-     * Search past projects
-* Create New Job button
-    * This button could hide the current frame while displaying a new frame
-containing the form that the user must fill to request a new job creation
-        * Submit Button
-            * This will structure all the data input by the user into XML in
-preparation for a POST request (*_REQ_*: XML schema)
-            * Establish connection with server, send headers and POST body
-        * JComboBox for job type (Plumbing, Electrical, etc)
-        * Auto-fill name, address, phone# from profile
-            * Allow editing with these fields, profile just provides default values
-            * JFormattedTextField for input
-        * Get path to image file
-            * Possible thumbnail?
-            * Suggest multiple POSTs if we incorporate images and let the backend
-handle linking the images with the XML data
+* Page Flow
+    * Someone mentioned very early on about having some kind of splash screen with stock photos w/e so we could have that be the startup page with a login/register button 
+    * Alternately, we could take the user directly to the login/register page (see "Login Popup" below)
+    * Login page -> Database -> Home page
+    * Register button -> Registration form (see "Create New Profile link" below) -> Database -> Home page (or some kind of confirmation page which then goes to the home page)
+    * Logout -> Startup page/Login page (depending on which we choose as the starting point)
+    * Create new job -> Job entry form (see "Create New Job Button" below) -> Database -> Confirmation/review page
+    * ... continue to describe flows/communication with server/database as page descriptions are fleshed out below ...
+
+* Home page
+    * Links to other pages, and general information and news updates.
+    * *We should probably refer to windows and frames instead of "pages" to prevent confusion* 
+    * *News and updates could be a separate window that is displayed after successful login*
+        * *With focus going to this dialogBox*
+    * To clarify, would "news updates" be like an announcement stream (like the Wings home page) or more of a notification system (like "X has bid on your job Y")?
+    * Links
+        * Profile
+        * Search bar
+        * Create new job
+        * View jobs
+        * ... more links as needed ...
+        * Logout
+
 * Login Popup (Test GUI interface below)
 ![](http://i.imgur.com/NW6IzI3.png?1)
     * _We could share this with the contractor since both parties are required to log in_
@@ -44,8 +37,46 @@ handle linking the images with the XML data
             * Submit Button
                 * Will need to communicate with the DB (validity checks: ensure UID is indeed unique)
         * Once new profile is created, users will return to the login prompt
-* Home page
-    * Links to other pages, and general information and news updates.
-    * *We should probably refer to windows and frames instead of "pages" to prevent confusion* 
-    * *News and updates could be a separate window that is displayed after successful login*
-        * *With focus going to this dialogBox*
+
+* Profile
+    * Show past jobs (which contracts they used for past jobs)
+    * how should we handle contact info (eg: where the contractor needs to go like address etc.)
+        * Detailed contact info for contractors should go in job posting/description IMO
+        * Customer profile should only display maybe like City, State (something general so they can have an idea of location, but not necessarily ALL of their contact info)
+    * Show rating from contractors
+    * Show open jobs
+
+* Search bar
+    * Search for contractors
+         * Options to narrow by distance, contractor specialty, or keyword.
+    * Search past projects
+
+* Create New Job button
+    * This button could hide the current frame while displaying a new frame
+containing the form that the user must fill to request a new job creation
+        * Submit Button
+            * This will structure all the data input by the user into XML in
+preparation for a POST request (*_REQ_*: XML schema)
+            * Establish connection with server, send headers and POST body
+        * JComboBox for job type (Plumbing, Electrical, etc)
+        * Auto-fill name, address, phone# from profile
+            * Allow editing with these fields, profile just provides default values
+            * JFormattedTextField for input
+        * Get path to image file
+            * Possible thumbnail?
+            * Suggest multiple POSTs if we incorporate images and let the backend
+handle linking the images with the XML data
+
+* View Jobs
+    * Division (possibly a new page? or just a division on the same page) to show PAST jobs vs OPEN jobs
+    * This would require an http request to query the DB, preferably a POST request
+    * Open Jobs
+         * View bids/time left before job closes
+         * Contractor name should link to their profile
+         * Payment options
+
+Contractor Profile
+    * Need communication with Contractor GUI group to synchronize as much as possible
+    * Should be able to see past jobs, reviews, pics
+
+
