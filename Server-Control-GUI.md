@@ -18,7 +18,8 @@ The database aspect of the Server Control GUI will consist of two parts, access 
 * View or modify user accounts including password reset
 * Enable and disable user accounts
 * Show and hide user accounts
-* View user account history.
+* View user account history
+* View transaction history
 
 Viewing the user account history may vary between homeowner and contractor accounts. **This will also depend on the database schema.** While a homeowner will typically only contact one contractor for each job, multiple contractors will bid on each job. To view a complete history, the administrator must have access to view past bids, both successful and unsuccessful, for the contractors while only needing to view completed jobs for the homeowner. Both homeowner and contractor will have pending jobs to be viewed. The final part of the database aspect of the Server Control GUI will be access to transaction history. This will allow the administrator to view and handle any previous payments to assist in any payment disputes or issues.
 
