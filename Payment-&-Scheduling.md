@@ -1,4 +1,6 @@
 ##Outline
+Outlined below are all of the things our portion of the projects needs to run, and all the things groups can expect our portion to do.
+
 1. What we need to be sent:
 
     1. The winning contractor ID, the client ID of the buyer, and the total cost of the job. 
