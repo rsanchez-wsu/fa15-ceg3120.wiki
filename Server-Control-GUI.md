@@ -22,15 +22,25 @@ The database aspect of the Server Control GUI will consist of two parts, access 
 
 Viewing the user account history may vary between homeowner and contractor accounts. **This will also depend on the database schema.** While a homeowner will typically only contact one contractor for each job, multiple contractors will bid on each job. To view a complete history, the administrator must have access to view past bids, both successful and unsuccessful, for the contractors while only needing to view completed jobs for the homeowner. Both homeowner and contractor will have pending jobs to be viewed. The final part of the database aspect of the Server Control GUI will be access to transaction history. This will allow the administrator to view and handle any previous payments to assist in any payment disputes or issues.
 
-reboot server and schedule reboots.
+### Messaging System ###
+The messaging system will consist of two primary functions. The first function will be to allow the administrators to communicate directly with a single or several users. This will create a channel of communication for troubleshooting and issue handling.  
+The second function will be a mass messaging system. This system will allow the administrator to contact all users at the same time. This function will be useful to notify users of system issues or maintenance.
 
-Panel to add maintenance mass emails and such
+### Task Scheduler ###
+The task scheduler will be used to schedule server functions. To simplify scheduling for the administrator, common tasks such as server reboot and system backups can be loaded into a drop down box or accessible via button click. The task scheduler will then schedule the task to be performed during the time specified or during a predetermined low usage time so that application performance will be minimally affected. The administrator will also be able to view, edit, and remove previously scheduled tasks.
 
-View log files
+### System Logs ###
+The system logs page will display a list of logs for the server. This may include, but is not limited to:
+* System errors
+* Database discrepancies
+* System resets
+* System backups (successful and unsuccessful)
+* Unauthorized access attempts
+* User traffic 
 
-
-GUI Design:
-
+## GUI Design ##
+### First Draft###
 ![Rough Image Server GUI](http://i292.photobucket.com/albums/mm38/starssoftball15/Rough%20Sketch_Server%20GUI_zpsk2daxfag.jpg)
 
+## Comments/Suggestions ##
 *I like the idea of using tabbedView. I think I'm going to pitch that idea to my group as well. Thanks!* **Homeowner UI**
