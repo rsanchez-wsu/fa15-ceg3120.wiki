@@ -23,10 +23,11 @@ The database aspect of the Server Control GUI will consist of two parts, access 
 * View user account history
 * View transaction history
 
+To aid in finding the correct user accounts the GUI will have fuzzy search, filter, and sort features.
 Viewing the user account history may vary between homeowner and contractor accounts. **This will also depend on the database schema.** While a homeowner will typically only contact one contractor for each job, multiple contractors will bid on each job. To view a complete history, the administrator must have access to view past bids, both successful and unsuccessful, for the contractors while only needing to view completed jobs for the homeowner. Both homeowner and contractor will have pending jobs to be viewed. The final part of the database aspect of the Server Control GUI will be access to transaction history. This will allow the administrator to view and handle any previous payments to assist in any payment disputes or issues.
 
 ### Messaging System ###
-The messaging system will consist of two primary functions. The first function will be to allow the administrators to communicate directly with a single or several users. This will create a channel of communication for troubleshooting and issue handling.  
+The messaging system will consist of two primary functions. The first function will be to allow the administrators to communicate directly with a single or several users via email. This will create a channel of communication for troubleshooting and issue handling.  
 The second function will be a mass messaging system. This system will allow the administrator to contact all users at the same time. This function will be useful to notify users of system issues or maintenance.
 
 ### Task Scheduler ###
