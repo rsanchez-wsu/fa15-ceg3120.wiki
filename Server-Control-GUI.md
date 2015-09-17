@@ -1,5 +1,6 @@
 # Server Control GUI #
-The Server Control GUI is the primary access point for the administrators to view and access the various aspects of the application providing a simpler way to access and control the server.
+The Server Control GUI is the primary access point for the administrators to view and access the various aspects of the application providing a simpler way to access and control the server. To access the server control GUI, an administrator will need to enter a username and password into a login screen similar to the login screen for the homeowners and contractors.
+
 ## Dash Board ##
 The dash board will be the loading page of the Server Control GUI. From this page, the user will be able to access various features to edit, maintain, and troubleshoot issues with the application. These features may include, but are not limited to, the following:
 * Analytics
