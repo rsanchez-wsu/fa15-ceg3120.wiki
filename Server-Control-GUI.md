@@ -3,7 +3,7 @@ The Server Control GUI is the primary access point for the administrators to vie
 
 ## Dash Board ##
 The dash board will be the loading page of the Server Control GUI. From this page, the user will be able to access various features to edit, maintain, and troubleshoot issues with the application. These features may include, but are not limited to, the following:
-* Analytics
+* [Analytics](###Analytics)
 * Database Access
 * Messaging System
 * Task Scheduler
