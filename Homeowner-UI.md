@@ -74,6 +74,7 @@
     * Get path to image file
         * Possible thumbnail?
         * Suggest multiple POSTs if we incorporate images and let the backend handle linking the images with the XML data
+    * _The data transmission concepts will continue to change until we hash out how we will communicate_
 
 ### **View Jobs**
 * Division (possibly a new page? or just a division on the same page) to show PAST jobs vs OPEN jobs
