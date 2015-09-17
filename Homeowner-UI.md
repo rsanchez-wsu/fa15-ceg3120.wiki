@@ -9,6 +9,15 @@
 
 ## **INDIVIDUAL PAGE ORGANIZATION** 
 
+
+### **Comms**
+* We need to establish what connection protocol is going to be used. Most likely TCP
+* Are we going to hard code the server address for now? If not how would this be resolved?
+* Need to establish data format for transmission (XML, JSON, binary, URL parameters, etc)
+* Protocol for dropped connection
+    * How often should we retry? Timeout lengths?
+    * Should we kill/restart the process after n retries to attempt to reconnect?
+
 ### **Home Page**
 * Links to other pages, and general information and news updates.
 * We should probably refer to windows and frames instead of "pages" to prevent confusion 
@@ -68,6 +77,7 @@
 
 ### **View Jobs**
 * Division (possibly a new page? or just a division on the same page) to show PAST jobs vs OPEN jobs
+    * _I would prefer a new page(tab)_
 * This would require an http request to query the DB, preferably a POST request
 * Open Jobs
      * View bids/time left before job closes
