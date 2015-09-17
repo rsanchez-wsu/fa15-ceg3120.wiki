@@ -8,7 +8,8 @@ The dash board will be the loading page of the Server Control GUI. From this pag
 * [Messaging System](Server-Control-GUI#messaging-system)
 * [Task Scheduler](Server-Control-GUI#task-scheduler)
 * [System Logs](Server-Control-GUI#system-logs)
-  
+
+A sample GUI is shown [here](Server-Control-GUI#gui-design).
 ### Analytics ###
 The analytics page will consist of a status information about the application. This may include information such as number of homeowners, number of contractors, total current jobs, total past jobs, completed jobs per month, system up-time, as well as the current status and version of the database and other protocols. The analytics page need not contain any methods to edit these features just to view the overall status of the application.  
 
@@ -46,3 +47,6 @@ The system logs page will display a list of logs for the server. This may includ
 
 ## Comments/Suggestions ##
 *I like the idea of using tabbedView. I think I'm going to pitch that idea to my group as well. Thanks!* **Homeowner UI**
+
+
+[\[top of page\]](Server-Control-GUI#server-control-gui)
