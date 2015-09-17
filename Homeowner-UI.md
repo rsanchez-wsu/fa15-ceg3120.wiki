@@ -76,4 +76,5 @@
 
 ### **Contractor Profile**
 * Need communication with Contractor GUI group to synchronize as much as possible
+    * _This data would actually come from the database. We could share the Contractor UI profile display code if it's modular enough to slip in.  Otherwise we'll need our own profile display_
 * Should be able to see past jobs, reviews, pics
