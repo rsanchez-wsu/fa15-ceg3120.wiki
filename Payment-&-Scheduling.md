@@ -61,4 +61,4 @@ Or just ask through GitHub.
         from google or built in Java calendar objects
      *  Possible candidate: JCalendar and Java.util.Calendar
 
-##Group Member Responsibilities (tentative)
+##Questions?
