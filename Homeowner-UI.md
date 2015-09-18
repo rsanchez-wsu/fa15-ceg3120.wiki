@@ -6,21 +6,24 @@
 * Logout -> Startup page/Login page (depending on which we choose as the starting point)
 * Create new job -> Job entry form (see "Create New Job Button" below) -> Database -> Confirmation/review page
 * ... continue to describe flows/communication with server/database as page descriptions are fleshed out below ...
+* **Do you think it would be worthwhile to develop data flow diagrams to better describe this section? I should be able to get some drafted over the weekend (and ofc anyone else can do the same because it might help illustrate whether we're on the same page, so to speak, or not) if we wanted them, but it might be redundant/something we just don't have time for.**
 
 ## **INDIVIDUAL PAGE ORGANIZATION** 
 
 
 ### **Comms**
 * We need to establish what connection protocol is going to be used. Most likely TCP
-* Are we going to hard code the server address for now? If not how would this be resolved?
+    * _TCP has my vote, at least, and I assume that will be what most of us are familiar with_
+* Are we going to hard code the server address for now? (_Probably the best way to handle it unless the class decides otherwise_) If not how would this be resolved?
 * Need to establish data format for transmission (XML, JSON, binary, URL parameters, etc)
 * Protocol for dropped connection
     * How often should we retry? Timeout lengths?
     * Should we kill/restart the process after n retries to attempt to reconnect?
+* _Will this be something standardized for ALL groups or do we each develop our own protocol?_
 
 ### **Home Page**
 * Links to other pages, and general information and news updates.
-* We should probably refer to windows and frames instead of "pages" to prevent confusion 
+* We should probably refer to windows/frames/tabs instead of "pages" to prevent confusion 
 * News and updates could be a separate window that is displayed after successful login
     * With focus going to this dialogBox
 * To clarify, would "news updates" be like an announcement stream (like the Wings home page) or more of a notification system (like "X has bid on your job Y")?
@@ -77,8 +80,7 @@
     * _The data transmission concepts will continue to change until we hash out how we will communicate_
 
 ### **View Jobs**
-* Division (possibly a new page? or just a division on the same page) to show PAST jobs vs OPEN jobs
-    * _I would prefer a new page(tab)_
+* Different pages/tabs to show PAST jobs vs OPEN jobs
 * This would require an http request to query the DB, preferably a POST request
 * Open Jobs
      * View bids/time left before job closes
@@ -88,4 +90,5 @@
 ### **Contractor Profile**
 * Need communication with Contractor GUI group to synchronize as much as possible
     * _This data would actually come from the database. We could share the Contractor UI profile display code if it's modular enough to slip in.  Otherwise we'll need our own profile display_
+    * _Apologies for not clarifying- I meant more in terms of what types of information they are displaying. Predictably, any information they deem important enough for the contractor's view of their own/other contractors' profiles should also go in the homeowner's view of the contractor profile. Unless all of that is sorted out by the database as well (the way I assumed was that we had to specify what information we would request from the database and then already have a coded format for displaying it therefore need to know what types of information the contractors are storing into the database)? Tbh I have very shaky/limited database knowledge so that's all sort of fuzzy for me._
 * Should be able to see past jobs, reviews, pics
