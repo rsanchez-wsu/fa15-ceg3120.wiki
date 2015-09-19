@@ -1,5 +1,5 @@
 ## OpenID login
-* (Libraries available.)[http://openid.net/developers/libraries/]
+* [Libraries available.](http://openid.net/developers/libraries/)
 
 ## Live chat
 
