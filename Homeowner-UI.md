@@ -51,7 +51,7 @@
         * Submit Button
             * Will need to communicate with the DB (validity checks: ensure UID is indeed unique)
     * Once new profile is created, users will return to the login prompt
-![](http://i.imgur.com/NW6IzI3.png?1)
+![](http://i.imgur.com/Wu9N9ly.png?1)
 
 ### **Profile**
 * Show past jobs (which contracts they used for past jobs)
