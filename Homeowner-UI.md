@@ -22,6 +22,7 @@
 * _Will this be something standardized for ALL groups or do we each develop our own protocol?_
 
 ### **Home Page**
+![](http://i.imgur.com/77IgMXA.png?1)
 * Links to other pages, and general information and news updates.
 * We should probably refer to windows/frames/tabs instead of "pages" to prevent confusion 
 * News and updates could be a separate window that is displayed after successful login
