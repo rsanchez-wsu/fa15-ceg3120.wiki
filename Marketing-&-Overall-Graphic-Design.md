@@ -13,6 +13,6 @@
 
 #Log In/Home Screen
 * Adding stock photos of contractors working and happy homeowners would add legitimacy for our group.
-
+* The legitimacy can be enhanced by adding some customer reviews, as they become available.
 
 #Ideas for Different Pages 
