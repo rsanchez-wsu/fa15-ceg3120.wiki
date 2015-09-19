@@ -36,6 +36,8 @@
     * ... more links as needed ...
     * Logout
 
+
+
 ### **Login Popup**
 * We could share this with the contractor since both parties are required to log in
     * Based on their account type launch corresponding window for further job creation/view
@@ -51,7 +53,8 @@
         * Submit Button
             * Will need to communicate with the DB (validity checks: ensure UID is indeed unique)
     * Once new profile is created, users will return to the login prompt
-![](http://i.imgur.com/Wu9N9ly.png?1)
+* Possible create a profile window. Please put any suggestions or comments below
+![Create an Account](https://i.imgur.com/fasdp5g.png)
 
 ### **Profile**
 * Show past jobs (which contracts they used for past jobs)
@@ -60,6 +63,9 @@
     * Customer profile should only display maybe like City, State (something general so they can have an idea of location, but not necessarily ALL of their contact info)
 * Show rating from contractors
 * Show open jobs
+
+* Possible layout for Homeowner Profile window. Please put any suggestions or comments below.
+![](https://i.imgur.com/qpD1Lvs.png)
 
 ### **Search Bar**
 * Search for contractors
@@ -80,6 +86,9 @@
         * Suggest multiple POSTs if we incorporate images and let the backend handle linking the images with the XML data
     * _The data transmission concepts will continue to change until we hash out how we will communicate_
 
+* Possible layout for job posting window. Please put any suggestions or comments below.
+![Post a job](https://i.imgur.com/MAoL4nq.png)
+
 ### **View Jobs**
 * Different pages/tabs to show PAST jobs vs OPEN jobs
 * This would require an http request to query the DB, preferably a POST request
@@ -87,6 +96,10 @@
      * View bids/time left before job closes
      * Contractor name should link to their profile
      * Payment options
+* Possible previous jobs and review windows. Please put any suggestions or comments below.
+![Previous Jobs Window](http://i.imgur.com/yDzAWwY.png)
+![Review a Contractor](http://i.imgur.com/RcB8abh.png)
+
 
 ### **Contractor Profile**
 * Need communication with Contractor GUI group to synchronize as much as possible
