@@ -48,6 +48,7 @@ The system logs page will display a list of logs for the server. This may includ
 
 ## Comments/Suggestions ##
 *I like the idea of using tabbedView. I think I'm going to pitch that idea to my group as well. Thanks!* **Homeowner UI**
+We could possibly use the [JSch library](http://www.jcraft.com/jsch/index.html) to have an ssh connection for running commands on the server
 
 ### Would Be Nice ###
 Brushable timeline for server logs. [example](http://bl.ocks.org/mbostock/1667367)
