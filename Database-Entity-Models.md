@@ -83,6 +83,7 @@
 <br/>dba.SendPaymentToServer( float amount, String PaymentForm );
 
 XML result will be similar to this:
+<br/><br/>
 <DatabaseAccess>
  <Payment>
    <Amount>32.00</Amount>
