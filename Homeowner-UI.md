@@ -6,7 +6,6 @@
 * Logout -> Startup page/Login page (depending on which we choose as the starting point)
 * Create new job -> Job entry form (see "Create New Job Button" below) -> Database -> Confirmation/review page
 * ... continue to describe flows/communication with server/database as page descriptions are fleshed out below ...
-* **Do you think it would be worthwhile to develop data flow diagrams to better describe this section? I should be able to get some drafted over the weekend (and ofc anyone else can do the same because it might help illustrate whether we're on the same page, so to speak, or not) if we wanted them, but it might be redundant/something we just don't have time for.**
 
 ## **INDIVIDUAL PAGE ORGANIZATION** 
 
@@ -36,8 +35,6 @@
     * ... more links as needed ...
     * Logout
 
-
-
 ### **Login Popup**
 * We could share this with the contractor since both parties are required to log in
     * Based on their account type launch corresponding window for further job creation/view
@@ -66,6 +63,8 @@
 
 * Possible layout for Homeowner Profile window. Please put any suggestions or comments below.
 ![](https://i.imgur.com/qpD1Lvs.png)
+    * I like the newsfeed sidebar but maybe we could move the search bar so it's above/inline with the newsfeed 
+    * Maybe the "report contractor" button should go on the contractor's page? That way you just click it and it reports that user's profile (after checking that the homeowner has actually had a job done by that contractor ofc)- otherwise how do you specify which contractor you want to report? Would clicking the button take you to a page that lists all the contractors you've hired? I'm just having a hard time visualizing it and I feel like it would be more intuitive to have on each contractor's page.
 
 ### **Search Bar**
 * Search for contractors
@@ -99,7 +98,6 @@
 * Possible previous jobs and review windows. Please put any suggestions or comments below.
 ![Previous Jobs Window](http://i.imgur.com/yDzAWwY.png)
 ![Review a Contractor](http://i.imgur.com/RcB8abh.png)
-
 
 ### **Contractor Profile**
 * Need communication with Contractor GUI group to synchronize as much as possible
