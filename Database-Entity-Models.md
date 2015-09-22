@@ -78,16 +78,16 @@
 *We will be implementing a data access layer that will handle the getting and setting to the database.
 *This class will simply be created and called.
 *Example:
-*DatabaseAccess dba = new DatabaseAccess()
-*dba.SendPaymentToServer( float amount, String PaymentForm );
+<br/>DatabaseAccess dba = new DatabaseAccess()
+<br/>dba.SendPaymentToServer( float amount, String PaymentForm );
 
 XML result will be similar to this:
-*<DatabaseAccess>
-* <Payment>
-*   <Amount>32.00</Amount>
-*   <Paymentform>Cash</Paymentform>
-* </Payment>
-*</DatabaseAccess>
+<DatabaseAccess>
+ <Payment>
+   <Amount>32.00</Amount>
+   <Paymentform>Cash</Paymentform>
+ </Payment>
+</DatabaseAccess>
 
 ##Questions
 * From **Payment & Scheduling**: Because we are having the homeowner pick a date for the job to be completed, and also choose a time from the group of times the contractor is available, we were wondering if you wanted to include a String for specific times in your list of items also to include with the appointment date and info? 
