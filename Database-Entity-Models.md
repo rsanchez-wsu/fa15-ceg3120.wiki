@@ -85,10 +85,10 @@
 XML result will be similar to this:
 <br/><br/>
 \<DatabaseAccess\><br/>
- \<Payment\><br/>
-   \<Amount\>32.00\</Amount\><br/>
-   \<Paymentform\>Cash\</Paymentform\><br/>
- \</Payment\><br/>
+&nbsp; &nbsp;\<Payment\><br/>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  \<Amount\>32.00\</Amount\><br/>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  \<Paymentform\>Cash\</Paymentform\><br/>
+ &nbsp;&nbsp;\</Payment\><br/>
 \</DatabaseAccess\><br/>
 
 ##Questions
