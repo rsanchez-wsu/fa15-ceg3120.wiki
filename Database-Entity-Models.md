@@ -78,6 +78,7 @@
 *We will be implementing a data access layer that will handle the getting and setting to the database.
 *This class will simply be created and called.
 *Example:
+<br/>
 <br/>DatabaseAccess dba = new DatabaseAccess()
 <br/>dba.SendPaymentToServer( float amount, String PaymentForm );
 
