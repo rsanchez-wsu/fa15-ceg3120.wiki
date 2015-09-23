@@ -20,6 +20,10 @@ Outlined below are all of the things our portion of the projects needs to run, a
         1. (may have a reschedule option if needed)
     1. The payment system will decrement the required amounts from the client’s account.
         1. As stated earlier this can happen at the time of purchase or can happen if we wanted to do a scheduling system for paying parts at a time.
+    1. A scheduling window will appear with a choice of Month, date, and time for the client to decide when the contractor will come out for the appointment. Below are examples of the window the client will see:
+![](http://i.imgur.com/IeSKQFO.png)
+![](http://i.imgur.com/OpFBCRC.png)
+![](http://i.imgur.com/ObRHoAE.png)
 
 1. Groups can expect our part to send the following:
     1. An update for fields regarding money or payment dates.
