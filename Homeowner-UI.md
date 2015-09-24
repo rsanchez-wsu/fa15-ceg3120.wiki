@@ -54,6 +54,7 @@
     * Once new profile is created, users will return to the login prompt
 * Possible create a profile window. Please put any suggestions or comments below
 ![Create an Account](https://i.imgur.com/fasdp5g.png)
+* If we are going to incorporate an image with the profile, they should be able to input it here...
 
 ### **Profile**
 * Show past jobs (which contracts they used for past jobs)
@@ -67,7 +68,6 @@
 ![](https://i.imgur.com/qpD1Lvs.png)
     * I like the newsfeed sidebar but maybe we could move the search bar so it's above/inline with the newsfeed 
     * Maybe the "report contractor" button should go on the contractor's page? That way you just click it and it reports that user's profile (after checking that the homeowner has actually had a job done by that contractor ofc)- otherwise how do you specify which contractor you want to report? Would clicking the button take you to a page that lists all the contractors you've hired? I'm just having a hard time visualizing it and I feel like it would be more intuitive to have on each contractor's page.
-    * If we are going to incorporate an image with the profile, they should be able to input it here...
 
 ### **Search Bar**
 * Search for contractors
