@@ -8,7 +8,7 @@ Outlined below are all of the things our portion of the projects needs to run, a
         1. May be in the form of am XML file with all of the required information.
         1. If in the form of XML we just need to know how you plan to structure it so we can parse it correctly.
         1. If not let us know how you plan to send it so we can set it up to read correctly 
-            * _I believe the easiest way to do this since the payment/sched is part of the main unit would be to just pass objects around.  Build an obj in common with all the data fields you need to operate, and we'll import your class, fill in the data and pass of a reference to your client. Your communications with the DB would be through the networking team, and I believe they're planning on receiving objs and translating that to XML to ship to the DB. So none of the clients should be build their own XML... unless I'm mistaken of course._
+            * _I believe the easiest way to do this since the payment/sched is part of the main unit would be to just pass objects around.  Build an class in the common module with all the data fields you need to operate, and we'll import your class, fill in the data and pass of a reference to your client. Your communications with the DB would be through the networking team, and I believe they're planning on receiving objs and translating that to XML to ship to the DB. So none of the clients should be build their own XML... unless I'm mistaken of course._
 
 1. Our part will then do the following:
     1. Bring up a payment window that the client will use to pay
