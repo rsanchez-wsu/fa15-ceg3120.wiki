@@ -19,6 +19,8 @@
     * How often should we retry? Timeout lengths?
     * Should we kill/restart the process after n retries to attempt to reconnect?
 * _Will this be something standardized for ALL groups or do we each develop our own protocol?_
+* __From my understanding, we won't be making the connection ourselves.  We will provide the network an ADT obj, they will translate that to XML ship it to the DB, and, if necessary, ship a return ADT obj back to us.  We just need to provide the Network team with the nitty gritty on what those objs will look like__
+    * __We will need to decide whether we are going to wait for a comms fail response, timeout ourselves, or do both__
 
 ### **Home Page**
 ![](http://i.imgur.com/77IgMXA.png?1)
