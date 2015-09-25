@@ -9,6 +9,7 @@ Outlined below are all of the things our portion of the projects needs to run, a
         1. If in the form of XML we just need to know how you plan to structure it so we can parse it correctly.
         1. If not let us know how you plan to send it so we can set it up to read correctly 
             * _I believe the easiest way to do this since the payment/sched is part of the main unit would be to just pass objects around.  Build an class in the common module with all the data fields you need to operate, and we'll import your class, fill in the data and pass of a reference to your client. Your communications with the DB would be through the networking team, and I believe they're planning on receiving objs and translating that to XML to ship to the DB. So none of the clients should be build their own XML... unless I'm mistaken of course._
+     -That sounds cleaner and much more organized! I agree with this method, Paul.
 
 1. Our part will then do the following:
     1. Bring up a payment window that the client will use to pay
@@ -21,10 +22,13 @@ Outlined below are all of the things our portion of the projects needs to run, a
         1. (may have a reschedule option if needed)
     1. The payment system will decrement the required amounts from the client’s account.
         1. As stated earlier this can happen at the time of purchase or can happen if we wanted to do a scheduling system for paying parts at a time.
-    1. A scheduling window will appear with a choice of Month, date, and time for the client to decide when the contractor will come out for the appointment. Below are examples of the window the client will see:
+    1. A scheduling window will appear with a choice of Month, date, and time for the client to decide when the contractor will come out for the appointment. 
+    1. We decided to go with a tabbed window display. Below are examples of the window the client will see:
 ![](http://i.imgur.com/IeSKQFO.png)
 ![](http://i.imgur.com/OpFBCRC.png)
 ![](http://i.imgur.com/ObRHoAE.png)
+![](http://i.imgur.com/dW50EhJ.png)
+![](http://i.imgur.com/j0copLA.png)
 
 1. Groups can expect our part to send the following:
     1. An update for fields regarding money or payment dates.
@@ -35,35 +39,5 @@ Outlined below are all of the things our portion of the projects needs to run, a
         1. Subsequent dates will be done either one at a time or can be set up for automatic payment. (Once a month, every other week, etc.) 
 
 Let us know if you group needs anything. Our group lead is Emily Novak, email: novak.17@wright.edu
-
-Or just ask through GitHub. 
-##GUI and Buttons
-     *	Yes or no buttons, “Confirm Payment?” and "Confirm Appointment?" possibly a "cancel all"
-     *	Payment/ scheduling window GUI
-        - Calendar object embedded. User clicks date and a table of appointment
-          times appears, with buttons in one column for each selections saying
-          "Choose Appointment Time."
-        - "Confirm Appointment?" Button will appear after the date and time 
-          are selected. 
-   
-##Implementation
-     * Ask networking group about getting contractor info sent from some method 
-       of some kind in their code
-     * Look into Java socket library 
-
-##Payment
-     *	Some form of currency --> ConCoins
-     *	Date fields of payments. 
-     *	Sends info to the database after payment
-     *	Send payment to Database group
-     *  Check the customer's balance in the Database before payment to make sure they can pay.
-     *  (tentative) A payment plan system
-
-
-##Scheduling
-     *	Appointment times and dates (JTable?)
-     *	Embed calendar object from google/ look into calendar objects 
-        from google or built in Java calendar objects
-     *  Possible candidate: JCalendar and Java.util.Calendar
 
 ##Questions?
