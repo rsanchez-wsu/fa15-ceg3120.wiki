@@ -14,7 +14,7 @@ Email notifications from the server to a users profile email.
 
 
 ## JDBC
-* Libraries are available.
+* Derby library includes a JDBC driver.
 
 ## XML
 * Parser for XML/JSON object serialization
