@@ -99,5 +99,15 @@ XML result will be similar to this:
 * reviewRating : Int ( Doesn't need to be a char, can be just 0 to 5 then handled by the GUI. )
  * (0-5 stars?)
 
+# Push Notifications
+* We will be implementing functionality of push notification. It will be implemented for:
+ * Direct messages from user to user/technical support to user (how messaging system will be implemented?)
+ * Notifying contractors when bid experation is approaching (could be done for the day of an ending bid)
+ * Notifying winning contractor after bid ends
+ * Notifying user that bid has ended and who the winner of the job is
+* Could be more uses but should be left up to discussion with other groups and what they plan on implementing
+
+
 ##Questions
-* From **Payment & Scheduling**: Because we are having the homeowner pick a date for the job to be completed, and also choose a time from the group of times the contractor is available, we were wondering if you wanted to include a String for specific times in your list of items also to include with the appointment date and info? 
+* From **Payment & Scheduling**: Because we are having the homeowner pick a date for the job to be completed, and also choose a time from the group of times the contractor is available, we were wondering if you wanted to include a String for specific times in your list of items also to include with the appointment date and info?
+* We will need / should get a list of what other groups will need from the database.This will make it much simpler for us in the creation of the database (hard to build something, and create a way for the other groups to get what they need, if we do not know what they need).
