@@ -48,5 +48,5 @@ Please sign up with a name that is recognizable by the team.
 * Andrew Dobrovolc (username:dobspeedy)
 * Joe Dobrovolc   (Username:joedobrovolc)
 * Katrina Scott (username:katrinaScott)
-* Brian Knotts
+* Brian Knotts (BKEcho)
 * Corey Miller (CJMiller94)
