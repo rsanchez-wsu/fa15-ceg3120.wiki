@@ -43,7 +43,7 @@ Please sign up with a name that is recognizable by the team.
 * **Marcelle Bonterre(username: laanak08)**
 
 ## Group 6 (Homeowner GUI)
-* **Paul Quackenbush**
+* **Paul Quackenbush (pquackenbush)**
 * Aaron Siniff
 * Andrew Dobrovolc (username:dobspeedy)
 * Joe Dobrovolc   (Username:joedobrovolc)
