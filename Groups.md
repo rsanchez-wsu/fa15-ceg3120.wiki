@@ -44,7 +44,7 @@ Please sign up with a name that is recognizable by the team.
 
 ## Group 6 (Homeowner GUI)
 * **Paul Quackenbush (pquackenbush)**
-* Aaron Siniff
+* Aaron Siniff (aaronsiniff)
 * Andrew Dobrovolc (username:dobspeedy)
 * Joe Dobrovolc   (Username:joedobrovolc)
 * Katrina Scott (username:katrinaScott)
