@@ -4,7 +4,7 @@ Hello! Please read the Resources section if you're new to any of the topics or l
 
 If you create a new page, please add it to the sidebar for easier navigation.
 
-*Sign Up for Slack: <br />
+<b>Sign Up for Slack:</b> <br />
 https://fallceg3120.slack.com/signup
 
 `[[Page Title]]`
