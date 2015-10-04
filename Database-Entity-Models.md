@@ -121,22 +121,22 @@ XML result will be similar to this:
 The Payment and Scheduling group needs the database team to have columns in the table to hold the following attributes:
 
 1.	Info for client:
-a.	Client Id/name 
-b.	Available dates to let contractor work 
-c.	amount of money in account
-d.	payment date
-e.	final schedule time
+     a.	Client Id/name 
+     b.	Available dates to let contractor work 
+     c.	amount of money in account
+     d.	payment date
+     e.	final schedule time
 2.	Info for contractor
-a.	Contractor Id
-b.	Amount for job
-c.	Amount of money in account (for adding funds)
-d.	Final schedule time
+     a.	Contractor Id
+     b.	Amount for job
+     c.	Amount of money in account (for adding funds)
+     d.	Final schedule time
 
 We will need the following info at the time of payment and scheduling:
 1.	Info for client:
-a.	Client id/name
-b.	Amount of money
+     a.	Client id/name
+     b.	Amount of money
 2.	Info for contractor
-a.	Contractor id
-b.	Amount of money in the account
+     a.	Contractor id
+     b.	Amount of money in the account
 Note: we are not sure whether or not the information for the amount the job costs will be in the database at the time of scheduling. If it is we will need that as well. 
