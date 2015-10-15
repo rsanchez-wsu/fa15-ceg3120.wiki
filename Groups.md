@@ -27,11 +27,11 @@ Please sign up with a name that is recognizable by the team.
 * Alexander Woodie (woodie.5@wright.edu)
 
 ## Group 4 (Contractor GUI)
-* Josh Thomas (thomas.611@wright.edu)
+* **Josh Thomas (thomas.611@wright.edu)**
 * Keith Cooper (cooper.192@wright.edu)
 * Sean Webb (webb.158@wright.edu)
 * Bret Tagliaferri (tagliaferri.2@wright.edu)
-* **Brian Tighe (tighe.5@wright.edu)**
+* Brian Tighe (tighe.5@wright.edu)
 * Tanner Robinaugh (tannerrobinaugh@gmail.com)
 
 ## Group 5 (Core)
