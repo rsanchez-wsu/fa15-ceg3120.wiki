@@ -1,3 +1,13 @@
+## Network Message Model
+Please add to this list of message types to be sent between the various modules: clients, server, database, payments, scheduling.
+* NetworkMessage
+ * DataRequestMessage - Request data objects from the database.
+ * DataResponseMessage - Send requested data object back to requestor.
+ * ScheduleMessage - 
+ * ChatMessage
+
+
+
 ## OpenID login
 * [Libraries available.](http://openid.net/developers/libraries/)
 
