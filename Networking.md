@@ -58,9 +58,13 @@ This constructor helps for easy initialization.
 		return new MessageHolder("end", null);
 	}
 ```
-postChat and receiveChat methods are examples of reflection. Each method is given a NetworkHandler annotation with a unique channel. This channel is used when sending the object over the network it tells the receiver which method it should invoke in the object. You can see in the postChat method that a new MessageHolder is returned supplied with the channel argument "chatPostConfirmation" and the original message argument. This means that when the server receives this message it will invoke the postChat method and return the same message to the client on a different channel, the client will then receive the message and invoke the receiveChat method and not the postChat method. The receiveChat method returns a MessageHolder with the channel "end" and a null. This causes the receiver to end the network message loop and close the socket.
+postChat and receiveChat methods are examples of reflection. Each method is given a NetworkHandler annotation with a unique channel. This channel is used when sending the object over the network it tells the receiver which method it should invoke in the object. These methods can be used to do things with the object on the server or client. For example you could access the database and write the object properties to database fields.
 
-Finally getter and setter methods are included for each property in the JavaBean. These are used during the encoding/decoding process. I usually override the toString method as well including the properties in the string. It helps with debugging.
+You can see in the postChat method that a new MessageHolder is returned. The MessageHolder is supplied with the channel argument "chatPostConfirmation" and the original message argument. This means that when the server receives this message it will invoke the postChat method and return the same message to the client on a different channel, the client will then receive the message and invoke the receiveChat method and not the postChat method.
+
+The receiveChat method returns a MessageHolder with the channel "end" and a null. This causes the receiver to end the network message loop and close the socket.
+
+Finally, but not shown here, getter and setter methods are included for each property in the JavaBean object. These are used during the encoding/decoding process. I usually override the toString method as well including the properties in the string. It helps with debugging.
 
 ## OpenID login
 * [Libraries available.](http://openid.net/developers/libraries/)
