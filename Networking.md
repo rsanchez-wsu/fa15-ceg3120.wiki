@@ -1,12 +1,66 @@
-## Network Message Model
-Please add to this list of message types to be sent between the various modules: clients, server, database, payments, scheduling.
-* NetworkMessage
- * DataRequestMessage - Request data objects from the database.
- * DataResponseMessage - Send requested data object back to requestor.
- * ScheduleMessage - 
- * ChatMessage
+## Network Data Message Model
+The network model has been implemented using JavaBeans for serialization and reflection. Currently the networking-chat branch contains test classes implementing a partially functional chat message application. I encourage you to check out the branch and look at the code. I plan to add polling to the clients to fetch updates from the server periodically such as chat messages from other users and updated schedules.
 
+I will now discuss how you should implement data objects that you need to send over the network. These data objects can serve several purposes; ie. persistence to the database, processing data on the server, sending files. 
 
+```
+public class ChatData implements Serializable {
+
+	private static final long serialVersionUID = -5939310825171066784L;
+```
+First a Javabean should implement Serializable or some other interface that implements Serializable. We discussed in class how the serialVersionUID is used.
+
+    NetworkManager.registerNetworkHandlerClass(ChatData.class);
+
+The ChatData JavaBean object is then registered with the NetworkManager. If the NetworkManager doesn't know about an object it will ignore it. This register method also tests that the class has been implemented correctly.
+
+    NetworkManager.sendMessage("chatPost", new ChatData(text, from, to));
+
+Data objects are sent over the network inside of a MessageHolder which takes a channel argument and the data object argument.
+```
+	private String text;
+	private String from;
+	private String to;
+```
+Next define some properties. 'Primitive' Java types will be automatically handled by the XMLEncoder used in the NetworkManager. If you include properties that are not primitives, then you will need to add a persistence delegate that will tell the encoder how to handle the 'non-primitive' property.
+```
+	public ChatData() { }
+```
+A default constructor is required for the XMLDecoder to recreate the object from the xml.
+```
+	public ChatData(String messageText, String from, String to) {
+		this.text = messageText;
+		this.from = from;
+		this.to = to;
+	}
+```
+This constructor helps for easy initialization.
+```	
+	/**
+	 * Posts a chat message to the server.
+	 * @return The message
+	 */
+	@NetworkHandler(channel = "chatPost")
+	public static MessageHolder postChat(ChatData message) {
+		// TODO log chat messages to database
+		return new MessageHolder("chatPostConfirmation", message);
+	}
+	
+	/**
+	 * Receives a chat message, and updates the user's chat panel.
+	 * @return The message
+	 */
+	@NetworkHandler(channel = "chatPostConfirmation")
+	public static MessageHolder receiveChat(ChatData message) {
+		// TODO update chat panel
+		String text = message.to  + ": " + message.text + "\n";
+		TestClient.getChatPanel().appendToChatLog(text);
+		return new MessageHolder("end", null);
+	}
+```
+postChat and receiveChat methods are examples of reflection. Each method is given a NetworkHandler annotation with a unique channel. This channel is used when sending the object over the network it tells the receiver which method it should invoke in the object. You can see in the postChat method that a new MessageHolder is returned supplied with the channel argument "chatPostConfirmation" and the original message argument. This means that when the server receives this message it will invoke the postChat method and return the same message to the client on a different channel, the client will then receive the message and invoke the receiveChat method and not the postChat method.
+
+Finally getter and setter methods are included for each property in the JavaBean. These are used during the encoding/decoding process. I usually override the toString method as well including the properties in the string. It helps with debugging.
 
 ## OpenID login
 * [Libraries available.](http://openid.net/developers/libraries/)
