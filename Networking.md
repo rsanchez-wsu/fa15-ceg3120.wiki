@@ -64,7 +64,7 @@ You can see in the postChat method that a new MessageHolder is returned. The Mes
 
 The receiveChat method returns a MessageHolder with the channel "end" and a null. This causes the receiver to end the network message loop and close the socket.
 
-Finally, but not shown here, getter and setter methods are included for each property in the JavaBean object. These are used during the encoding/decoding process. I usually override the toString method as well including the properties in the string. It helps with debugging.
+Finally, but not shown here, getter and setter methods are included for each property in the JavaBean object. These are used during the encoding/decoding process. I usually override the toString method as well including the properties in the returned string. It helps with debugging.
 
 ## OpenID login
 * [Libraries available.](http://openid.net/developers/libraries/)
