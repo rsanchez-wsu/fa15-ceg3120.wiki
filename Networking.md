@@ -1,6 +1,17 @@
 ## Network Data Message Model
 The network model has been implemented using JavaBeans for serialization and reflection. Currently the networking-chat branch contains test classes implementing a partially functional chat message application. I encourage you to check out the branch and look at the code. I plan to add polling to the clients to fetch updates from the server periodically such as chat messages from other users and updated schedules.
 
+Here's how it works:
+
+1. Client sends a data object (JavaBean) with a specified channel to the server using the NetworkManager class to encode it to XML and transmit it through a socket connection.
+2. Server receives the XML and decodes it back into a data object using NetworkManager.
+3. The NetworkManager looks through the resulting object for static methods annotated with a NetworkHandler channel. The data object classes and enclosed NetworkHandler methods must be registered with the NetworkManager prior to sending or receiving data objects. Otherwise the data object is ignored.
+4. If the NetworkManager finds qualified methods it will invoke them.
+5. Depending on the method implementation the server can update the database or process the object in some other way.
+6. If the method returns a response message to the client it is sent back over the same socket connection. Otherwise the socket is disconnected.
+7. The returned object are processed the same way when received by the client.
+8. The message can loop continuously sending messages back and forth until one of the methods returns a message with the channel set to "end" or a null data object.
+
 I will now discuss how you should implement data objects that you need to send over the network. These data objects can serve several purposes; ie. persistence to the database, processing data on the server, sending files. 
 
 ```
