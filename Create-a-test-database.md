@@ -1,22 +1,20 @@
-Make sure you have derby installed though Eclipse.
-Go to the database development perspective in Eclipse
-In the Database Source Explorer, right click Database Connections and select New...
-Select Derby from the list that appears and name it ConConDB.
-On the next Specify a Driver and Connection Details click the New Drivers Definition button next to the disabled  Drivers dropdown list.
-Pick Derby Embedded JDBC version 10.2
-Go to the JAR List tab.
-Remove the derby.jar and click Add JAR/Zip...
-Navigate to the project and select the derby jar in modules/customer_client/lib
-Create database and test connection.
-It should now be listed in your Data Source Explorer> Database Connections.
-Right-click the ConConDB and select open SQL scrapbook
-At the top of the new panel select your MyDB from the Database: dropdown.
-Paste this into your scrapbook:
-
-
+1. Make sure you have derby installed though Eclipse.
+2. Go to the database development perspective in Eclipse
+3. In the Database Source Explorer, right click Database Connections and select New...
+4. Select Derby from the list that appears and name it ConConDB.
+5. On the next Specify a Driver and Connection Details click the New Drivers Definition button next to the disabled  Drivers dropdown list.
+6. Pick Derby Embedded JDBC version 10.2
+7. Go to the JAR List tab.
+8. Remove the derby.jar and click Add JAR/Zip...
+9. Navigate to the project and select the derby jar in modules/customer_client/lib
+10. Create database and test connection.
+11. It should now be listed in your Data Source Explorer> Database Connections.
+12. Right-click the ConConDB and select open SQL scrapbook
+13. At the top of the new panel select your MyDB from the Database: dropdown.
+14. Paste this into your scrapbook:
 
 ***
-`--<ScriptOptions statementTerminator=";"/>
+` --<ScriptOptions statementTerminator=";"/>
 
 DROP IF EXISTS INDEX SYSDEPENDS_INDEX2;
 
