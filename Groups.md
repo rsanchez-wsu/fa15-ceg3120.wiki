@@ -20,11 +20,11 @@ Please sign up with a name that is recognizable by the team.
 ## Group 3 (Payment & Scheduling)
 * **Emily Novak (emilynovak) (novak.17@wright.edu)**
 * Dallas Miller (DJ)(UN: n8rtw) (miller.1171@wright.edu)
-* Jason Gottweis (gottweis.2@wright.edu)
-* Ethan Bolender (ethanbolender@gmail.com)
+* Jason Gottweis (jgotty777) (gottweis.2@wright.edu)
+* Ethan Bolender (ethanbolender) (ethanbolender@gmail.com)
 * Jonathan Rosen (mythrilman) (mythrilman8@gmail.com)
-* Binh Nguyen (nguyen.108@wright.edu)
-* Alexander Woodie (woodie.5@wright.edu)
+* Binh Nguyen (CEG3120-BinhNguyen) (nguyen.108@wright.edu)
+* Alexander Woodie (AlexanderWoodie) (woodie.5@wright.edu)
 
 ## Group 4 (Contractor GUI)
 * **Josh Thomas (thomas.611@wright.edu)**
