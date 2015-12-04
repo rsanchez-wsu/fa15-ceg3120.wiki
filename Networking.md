@@ -80,6 +80,54 @@ Finally, but not shown here, getter and setter methods are included for each pro
 ## Client Database Requests Through Server
 A database integration branch has been created to show an example of how clients can request database resources over the network. [Review.java](https://github.com/rsanchez-wsu/fa15-ceg3120/blob/networking-database-integration/common/src/edu/wright/cs/fa15/ceg3120/concon/common/data/Review.java) has been implemented with NetworkHandler methods that a client can request to invoke on the server. The server will then execute the SQL statement and return the results to the requesting client. There is much left to be implemented, but this design should prove functional.
 
+The following is an example SELECT statement from [Review.java](https://github.com/rsanchez-wsu/fa15-ceg3120/blob/networking-database-integration/common/src/edu/wright/cs/fa15/ceg3120/concon/common/data/Review.java).
+```
+@NetworkHandler(channel = "fetchReview")
+	public MessageHolder fetch(Review review) {
+		boolean success = true;
+		try {
+			Database db = new Database();
+			PreparedStatement fetchStmt = null;
+			fetchStmt = db.getConnection().prepareStatement(FETCH_STMT);
+			try {
+				fetchStmt.setInt(1, review.id);
+				ResultSet rs = fetchStmt.executeQuery();
+				while (rs.next()) {
+					review.id = rs.getInt(1);
+					review.reviewerId = rs.getInt(2);
+					review.subjectId = rs.getInt(3);
+					review.jobId = rs.getInt(4);
+					review.date = rs.getString(5);
+					review.text = rs.getString(6);
+					review.rating = rs.getInt(7);
+				}
+			} catch (SQLException e) {
+				success = false;
+			} finally {
+				try {
+					fetchStmt.close();
+				} catch (NullPointerException e) {
+					// ignore
+				}
+			}
+		} catch (SQLException e1) {
+			// TODO Auto-generated catch block
+			e1.printStackTrace();
+		}
+		
+		if (success) {
+			return new MessageHolder("returnedReview", review);
+		}
+		return new MessageHolder("sqlFailed", review);
+	}
+
+	@NetworkHandler(channel = "returnedReview")
+	public MessageHolder returned(Review review) {
+		//TODO update UI with requested review details
+		return new MessageHolder("end", review);
+	}
+```
+
 ## OpenID login
 * [Libraries available.](http://openid.net/developers/libraries/)
 
