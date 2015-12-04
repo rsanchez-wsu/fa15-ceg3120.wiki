@@ -77,6 +77,9 @@ The receiveChat method returns a MessageHolder with the channel "end" and a null
 
 Finally, but not shown here, getter and setter methods are included for each property in the JavaBean object. These are used during the encoding/decoding process. I usually override the toString method as well including the properties in the returned string. It helps with debugging.
 
+## Client Database Requests Through Server
+A database integration branch has been created to show an example of how clients can request database resources over the network. [Review.java](https://github.com/rsanchez-wsu/fa15-ceg3120/blob/networking-database-integration/common/src/edu/wright/cs/fa15/ceg3120/concon/common/data/Review.java) has been implemented with NetworkHandler methods that a client can request to invoke on the server. The server will then execute the SQL statement and return the results to the requesting client. There is much left to be implemented, but this design should prove functional.
+
 ## OpenID login
 * [Libraries available.](http://openid.net/developers/libraries/)
 
