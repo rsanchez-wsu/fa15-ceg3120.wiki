@@ -82,6 +82,10 @@ A database integration branch has been created to show an example of how clients
 
 The following is an example SELECT statement from [Review.java](https://github.com/rsanchez-wsu/fa15-ceg3120/blob/networking-database-integration/common/src/edu/wright/cs/fa15/ceg3120/concon/common/data/Review.java).
 ```
+private static final String FETCH_STMT = 
+		"SELECT id, reviewerId, subjectId, jobId, date, text, rating "
+		+ "FROM reviews WHERE id = ?";
+
 @NetworkHandler(channel = "fetchReview")
 	public MessageHolder fetch(Review review) {
 		boolean success = true;
